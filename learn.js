@@ -48,7 +48,7 @@ ${state.cursor?esc(state.cursor.order||'顺序练习')+'　·　第 '+(state.cur
  <div id="campInvite" onclick="semester()"><div><small>期末复习　/　我的课程</small><h2>选一门课，开始章节冒险</h2></div><button>进入地图 →</button></div>
  <div class="row"><h2 style="margin-right:auto">题库大厅</h2><input type="search" placeholder="搜索考试、科目或题库" oninput="cards(this.value)"></div>
  <div class="row">${cats.map(x=>`<button class="${c===x?'on':''}" onclick="home('${x}')">${x}</button>`).join('')}</div><div class="grid" id="deck"></div>
- <footer>题库与进度仅保存在当前浏览器，清除网站数据会丢失记录。请保留导入原件。<br>网页版为刷题功能版，不含真题题库；本机 AI 逐页出题与课件解析需在电脑上运行「启动网站.cmd」。</footer>`
+ <footer>题库与进度仅保存在当前浏览器，清除网站数据会丢失记录。请保留导入原件。<br>课件在浏览器内解析，云端出题直连你选择的模型服务；不含真题题库，API Key 仅本次会话使用。</footer>`
  cards('')
 }
 function cards(q){
