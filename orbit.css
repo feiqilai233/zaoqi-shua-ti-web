@@ -1,0 +1,16 @@
+.launch{background:#39267c;color:white;font-weight:bold}.launch:hover{background:#5142a6;color:white}
+#orbit{width:min(760px,96vw);max-height:92dvh;padding:0;border-radius:20px;color:#192941;overscroll-behavior:contain}
+#orbit::backdrop{background:#0c1226bf;backdrop-filter:blur(4px)}
+#orbit .space{background:radial-gradient(ellipse at 68% 66%,#5849a0,transparent 55%),linear-gradient(120deg,#0a1a40,#232b65);color:white;padding:16px 22px}
+#orbit .hud{display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:bold;flex-wrap:wrap;font-size:14px}
+#orbit .hud strong{font-size:18px;margin:0}#orbit .hud button{color:white;background:#ffffff1c;padding:6px 10px}
+#orbit .life{font-size:22px;letter-spacing:3px;color:#ff8da5}
+#orbit .hud span:last-child{color:#ffe496}
+#orbit .play{padding:22px;overflow-wrap:anywhere}
+#orbit .choice{display:block;text-align:left;white-space:pre-wrap;width:100%;border:1px solid #d7dff0;border-radius:12px;margin:10px 0;padding:13px 16px;opacity:1}
+#orbit .choice[aria-pressed=true]:enabled{background:#eeeaff;border-color:#7061ca}
+#orbit .hit{background:#dcf9ea;color:#106245}#orbit .miss{background:#ffe4e2;color:#ab2830}
+#impact p{padding:14px;border-radius:12px}#orbit .float{animation:bob 2.5s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){#orbit .float{animation:none}}
+@media(max-width:560px){#orbit .play,#orbit .space{padding:12px}#orbit .hud{font-size:12px}#orbit .hud strong{font-size:15px}#orbit .life{font-size:17px}}
