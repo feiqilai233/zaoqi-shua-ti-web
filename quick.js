@@ -1,1 +1,80 @@
-ZnVuY3Rpb24gbGltaXRDb3VudCgpew0KIGNvbnN0IG49TnVtYmVyKGFtb3VudC52YWx1ZT09PSdjdXN0b20nP2N1c3RvbU4udmFsdWU6YW1vdW50LnZhbHVlKQ0KIGlmKE51bWJlci5pc0ludGVnZXIobikmJm4+PTEmJm48PTUwKXJldHVybiBuDQogbWVzc2FnZS50ZXh0Q29udGVudD0n5q+P6aG16aKY6YeP6K+35aGrIDEg6IezIDUwIOeahOaVtOaVsOOAgicNCiByZXR1cm4gMA0KfQ0KZnVuY3Rpb24gbWFrZUdhcHModGV4dCxzcmMsbGltaXQpew0KIGNvbnN0IHJlc3VsdD1bXQ0KIGNvbnN0IGxpbmVzPXRleHQuc3BsaXQoL1vjgILvvIHvvJ/vvJtcbl18KD88PVwuKVxzKy8pLm1hcCh4PT54LnRyaW0oKSkuZmlsdGVyKHg9PngubGVuZ3RoPj01JiZ4Lmxlbmd0aDw9NDAwKQ0KIGNvbnN0IHRlcm1zPWxpbmVzLm1hcChzPT57DQogY29uc3QgbT1zLm1hdGNoKC9eKC57MiwxOH0/KSg/OuaYr+aMh3zmmK985oyH55qE5pivfOWMheaLrHzlsZ7kuo5855So5LqOfOWFt+aciXzlj6vkvZx86KGo56S6fOensOS4unzkuLp877yafDopLykNCiByZXR1cm4gbT8uWzFdfHxzLm1hdGNoKC9bQS1aYS16XVtcdy1dezIsfXxcZCsoPzpcLlxkKyk/Lyk/LlswXXx8cy5tYXRjaCgvW1x1NGUwMC1cdTlmZmZdezIsNH0kLyk/LlswXQ0KIH0pLmZpbHRlcihCb29sZWFuKQ0KIGZvcihjb25zdCBzIG9mIGxpbmVzKXsNCiBjb25zdCB0ZXJtPXRlcm1zLmZpbmQodD0+cy5pbmNsdWRlcyh0KSkNCiBpZighdGVybXx8cy5sZW5ndGgtdGVybS5sZW5ndGg8Miljb250aW51ZQ0KIGNvbnN0IG9wdGlvbnM9Wy4uLm5ldyBTZXQodGVybXMuZmlsdGVyKHQ9PiFzLmluY2x1ZGVzKHQpKSldLnNsaWNlKDAsMykNCiBpZighb3B0aW9ucy5sZW5ndGgpew0KIGNvbnN0IG90aGVyPXMucmVwbGFjZUFsbCh0ZXJtLCcgJykuc3BsaXQoLyg/OuaYr+aMh3zmmK985bGe5LqOfOWMheaLrHzooajnpLp855So5LqOfOWSjHzkuI585oiWfOeahHzmjId85Li6fO+8jHzjgIF844CCfFxzKSsvKS5maWx0ZXIoeD0+eC5sZW5ndGg+PTImJngubGVuZ3RoPD0xOCYmIXguaW5jbHVkZXModGVybSkpDQogaWYoL15cZCskLy50ZXN0KHRlcm0pKW9wdGlvbnMucHVzaChTdHJpbmcoTnVtYmVyKHRlcm0pKzEpKQ0KIGVsc2Ugb3B0aW9ucy5wdXNoKC4uLm5ldyBTZXQob3RoZXIuc2xpY2UoMCwzKSkpDQogfQ0KIGlmKCFvcHRpb25zLmxlbmd0aHx8b3B0aW9ucy5pbmNsdWRlcyh0ZXJtKSljb250aW51ZQ0KIGNvbnN0IGFuc3dlcj1NYXRoLmZsb29yKE1hdGgucmFuZG9tKCkqKG9wdGlvbnMubGVuZ3RoKzEpKQ0KIG9wdGlvbnMuc3BsaWNlKGFuc3dlciwwLHRlcm0pDQogcmVzdWx0LnB1c2goe3F1ZXN0aW9uOifmoLnmja7ljp/mlofooaXlhajnqbrnvLpcbicrcy5yZXBsYWNlQWxsKHRlcm0sJ19fX18nKSxvcHRpb25zLGFuc3dlcixleHBsYW5hdGlvbjon5Y6f5paH77yaJytzLHNvdXJjZTpzcmMrJyDCtyDljp/mlofmjJbnqbonfSkNCiBpZihyZXN1bHQubGVuZ3RoPT09bGltaXQpYnJlYWsNCiB9DQogcmV0dXJuIHJlc3VsdA0KfQ0KZnVuY3Rpb24gc2Nhbk1hdGVyaWFsKCl7DQogcGFnZXNbcGFnZU5vXT1tYXRlcmlhbC52YWx1ZQ0KIGNvbnN0IGZpbGVOYW1lPW1hdGVyaWFsRmlsZS5maWxlc1swXT8ubmFtZXx8J+eymOi0tOi1hOaWmScNCiByZXR1cm4gUGFwZXIuc2NhbihwYWdlcyxmaWxlTmFtZSxsZWN0dXJlU291cmNlLnZhbHVlKQ0KfQ0KZnVuY3Rpb24gcXVpY2tSdW4oYWxsLG9yaWdpbmFscz1udWxsKXsNCiBjb25zdCBsaW1pdD1saW1pdENvdW50KCkNCiBpZighbGltaXR8fGJ1c3kpcmV0dXJuDQogY29uc3QgZG9jPW9yaWdpbmFsc3x8c2Nhbk1hdGVyaWFsKCkNCiBjb25zdCBleHRyYWN0ZWQ9UGFwZXIuYXNzZW1ibGUoZG9jLnJlY29yZHMpDQogY29uc3QgYmFuaz1bXSxza2lwcGVkPVtdLGZpbGVOYW1lPW1hdGVyaWFsRmlsZS5maWxlc1swXT8ubmFtZXx8J+eymOi0tOi1hOaWmScNCiBjb25zdCBncm91cGVkPW5ldyBNYXAoKQ0KIGZvcihjb25zdCBxIG9mIGV4dHJhY3RlZC5iYW5rKXsNCiAgaWYoIWdyb3VwZWQuaGFzKHEucGFnZSkpZ3JvdXBlZC5zZXQocS5wYWdlLFtdKQ0KICBncm91cGVkLmdldChxLnBhZ2UpLnB1c2gocSkNCiB9DQogbGV0IGxpbWl0ZWQ9MA0KIHBhZ2VzLmZvckVhY2goKHRleHQsbik9PnsNCiAgaWYoIWFsbCYmbiE9PXBhZ2VObylyZXR1cm4NCiAgY29uc3QgcGFnZT1uKzEsc3JjPWZpbGVOYW1lKycgwrcg56ysICcrcGFnZSsnIOmhtScNCiAgaWYoZG9jLnVzZWQuaGFzKHBhZ2UpfHxkb2Muc3RydWN0dXJlZCl7DQogICBjb25zdCBwYXJ0PWdyb3VwZWQuZ2V0KHBhZ2UpfHxbXQ0KICAgbGV0IHRha2VuPTANCiAgIGZvcihjb25zdCBxIG9mIHBhcnQpew0KICAgIGlmKFBhcGVyLnJlYWR5KHEpJiYrK3Rha2VuPmxpbWl0KXtsaW1pdGVkKys7Y29udGludWV9DQogICAgYmFuay5wdXNoKHEpDQogICB9DQogIH1lbHNlIGlmKCFvcmlnaW5hbHMpew0KICAgY29uc3QgcGFydD1tYWtlR2Fwcyh0ZXh0LHNyYyxsaW1pdCkNCiAgIGlmKCFwYXJ0Lmxlbmd0aClza2lwcGVkLnB1c2gocGFnZSkNCiAgIHBhcnQuZm9yRWFjaChxPT5iYW5rLnB1c2goc3RhbXAocSxzb3VyY2VLaW5kc1szXSxmaWxlTmFtZSxwYWdlKSkpDQogIH0NCiB9KQ0KIGNvbnN0IHdhcm5pbmdzPVsuLi5kb2MuaXNzdWVzLC4uLmV4dHJhY3RlZC5pc3N1ZXNdDQogaWYoIWJhbmsubGVuZ3RoKXsNCiAgbWVzc2FnZS50ZXh0Q29udGVudD13YXJuaW5nc1swXXx8KGRvYy5zdHJ1Y3R1cmVkPyfmnKzpobXmsqHmnInotbflp4vpopjnm67vvIzor7fpgInpopjlubLmiYDlnKjpobXmiJbmlbTku73mj5Dlj5bjgIInOifmnKrmib7liLDlj6/nu4PlhoXlrrnjgILmiavmj4/ku7bpnIDopoHlhYjor4bliKvmloflrZfjgIInKQ0KICByZXR1cm4NCiB9DQogaWYobGltaXRlZCYmIWNvbmZpcm0oJ+aMieavj+mhtemimOmHj+iuvue9ru+8jOacrOasoeS8mui3s+i/hyAnK2xpbWl0ZWQrJyDpgZPlt7Lor4bliKvljp/popjjgILnoa7orqTnu6fnu63vvJ/lj5bmtojlkI7lj6/osIPpq5jmr4/pobXpopjph4/vvIzmiJbnlKjmibnph4/lr7zlhaXjgIInKSlyZXR1cm4NCiBpZigoc2tpcHBlZC5sZW5ndGh8fHdhcm5pbmdzLmxlbmd0aCkmJiFjb25maXJtKCflj6/nu4MgJytiYW5rLmZpbHRlcihQYXBlci5yZWFkeSkubGVuZ3RoKycg6aKY77yM5b6F5qC45a+56aKY5Y2V54us5L+d55WZ44CCJysNCiAgKHNraXBwZWQubGVuZ3RoPyfmnKror4bliKvpobUgJytza2lwcGVkLnNsaWNlKDAsMjApLmpvaW4oJ+OAgScpOicnKSsnXG4nK3dhcm5pbmdzLnNsaWNlKDAsNCkuam9pbignXG4nKSsnXG7nu6fnu63lr7zlhaXvvJ8nKSlyZXR1cm4NCiBjb25zdCBuYW1lPSflv6vnu4MgwrcgJysobWF0ZXJpYWxGaWxlLmZpbGVzWzBdPy5uYW1lfHwn57KY6LS06LWE5paZJykrKGFsbD8nJzonIMK3IOesrCAnKyhwYWdlTm8rMSkrJyDpobUnKQ0KIGNvbnN0IGl0ZW09ZGVzY3JpYmVCYW5rKHtuYW1lLGNhdDon5oiR55qE6aKY5bqTJyxpY29uOifnu4MnLGJhbmt9LGNsYXNzTmFtZUlucHV0LnZhbHVlLGNoYXB0ZXJJbnB1dC52YWx1ZSkNCiBjb25zdCBleGlzdGluZz1zdGF0ZS5jdXN0b20uZmluZEluZGV4KGI9PmIubmFtZT09PW5hbWUmJmIuY291cnNlTmFtZT09PWl0ZW0uY291cnNlTmFtZSYmYi51bml0TmFtZT09PWl0ZW0udW5pdE5hbWUmJmIuYmFuay5sZW5ndGg9PT1iYW5rLmxlbmd0aCYmYi5iYW5rLmV2ZXJ5KChxLG4pPT5xLnF1ZXN0aW9uPT09YmFua1tuXS5xdWVzdGlvbiYmcS5zb3VyY2U9PT1iYW5rW25dLnNvdXJjZSYmcS5yZXZpZXdTdGF0dXM9PT1iYW5rW25dLnJldmlld1N0YXR1cyYmSlNPTi5zdHJpbmdpZnkocS5ldmlkZW5jZSk9PT1KU09OLnN0cmluZ2lmeShiYW5rW25dLmV2aWRlbmNlKSYmcS5leHBsYW5hdGlvbj09PWJhbmtbbl0uZXhwbGFuYXRpb24mJg0KIChxLnNvdXJjZS5pbmNsdWRlcygn5Y6f5paH5oyW56m6Jyl8fEpTT04uc3RyaW5naWZ5KHEub3B0aW9ucyk9PT1KU09OLnN0cmluZ2lmeShiYW5rW25dLm9wdGlvbnMpJiZTdHJpbmcocS5jaG9pY2VzKT09PVN0cmluZyhiYW5rW25dLmNob2ljZXMpKSkpDQogaWYoZXhpc3Rpbmc+PTApe3RyYWluZXIuY2xvc2UoKTtzdGFydChiYW5rcy5pbmRleE9mKHN0YXRlLmN1c3RvbVtleGlzdGluZ10pKTtyZXR1cm59DQogc3RhdGUuY3VzdG9tLnB1c2goaXRlbSkNCiBpZighc2F2ZSgpKXtzdGF0ZS5jdXN0b20ucG9wKCk7cmV0dXJufQ0KIGJhbmtzLnB1c2goaXRlbSk7Y2hhcHRlcklucHV0LnZhbHVlPScnO3RyYWluZXIuY2xvc2UoKTtzdGFydChiYW5rcy5sZW5ndGgtMSkNCn0NCg==
+function limitCount(){
+ const n=Number(amount.value==='custom'?customN.value:amount.value)
+ if(Number.isInteger(n)&&n>=1&&n<=50)return n
+ message.textContent='每页题量请填 1 至 50 的整数。'
+ return 0
+}
+function makeGaps(text,src,limit){
+ const result=[]
+ const lines=text.split(/[。！？；\n]|(?<=\.)\s+/).map(x=>x.trim()).filter(x=>x.length>=5&&x.length<=400)
+ const terms=lines.map(s=>{
+ const m=s.match(/^(.{2,18}?)(?:是指|是|指的是|包括|属于|用于|具有|叫作|表示|称为|为|：|:)/)
+ return m?.[1]||s.match(/[A-Za-z][\w-]{2,}|\d+(?:\.\d+)?/)?.[0]||s.match(/[\u4e00-\u9fff]{2,4}$/)?.[0]
+ }).filter(Boolean)
+ for(const s of lines){
+ const term=terms.find(t=>s.includes(t))
+ if(!term||s.length-term.length<2)continue
+ const options=[...new Set(terms.filter(t=>!s.includes(t)))].slice(0,3)
+ if(!options.length){
+ const other=s.replaceAll(term,' ').split(/(?:是指|是|属于|包括|表示|用于|和|与|或|的|指|为|，|、|。|\s)+/).filter(x=>x.length>=2&&x.length<=18&&!x.includes(term))
+ if(/^\d+$/.test(term))options.push(String(Number(term)+1))
+ else options.push(...new Set(other.slice(0,3)))
+ }
+ if(!options.length||options.includes(term))continue
+ const answer=Math.floor(Math.random()*(options.length+1))
+ options.splice(answer,0,term)
+ result.push({question:'根据原文补全空缺\n'+s.replaceAll(term,'____'),options,answer,explanation:'原文：'+s,source:src+' · 原文挖空'})
+ if(result.length===limit)break
+ }
+ return result
+}
+function scanMaterial(){
+ pages[pageNo]=material.value
+ const fileName=materialFile.files[0]?.name||'粘贴资料'
+ return Paper.scan(pages,fileName,lectureSource.value)
+}
+function quickRun(all,originals=null){
+ const limit=limitCount()
+ if(!limit||busy)return
+ const doc=originals||scanMaterial()
+ const extracted=Paper.assemble(doc.records)
+ const bank=[],skipped=[],fileName=materialFile.files[0]?.name||'粘贴资料'
+ const grouped=new Map()
+ for(const q of extracted.bank){
+  if(!grouped.has(q.page))grouped.set(q.page,[])
+  grouped.get(q.page).push(q)
+ }
+ let limited=0
+ pages.forEach((text,n)=>{
+  if(!all&&n!==pageNo)return
+  const page=n+1,src=fileName+' · 第 '+page+' 页'
+  if(doc.used.has(page)||doc.structured){
+   const part=grouped.get(page)||[]
+   let taken=0
+   for(const q of part){
+    if(Paper.ready(q)&&++taken>limit){limited++;continue}
+    bank.push(q)
+   }
+  }else if(!originals){
+   const part=makeGaps(text,src,limit)
+   if(!part.length)skipped.push(page)
+   part.forEach(q=>bank.push(stamp(q,sourceKinds[3],fileName,page)))
+  }
+ })
+ const warnings=[...doc.issues,...extracted.issues]
+ if(!bank.length){
+  message.textContent=warnings[0]||(doc.structured?'本页没有起始题目，请选题干所在页或整份提取。':'未找到可练内容。扫描件需要先识别文字。')
+  return
+ }
+ if(limited&&!confirm('按每页题量设置，本次会跳过 '+limited+' 道已识别原题。确认继续？取消后可调高每页题量，或用批量导入。'))return
+ if((skipped.length||warnings.length)&&!confirm('可练 '+bank.filter(Paper.ready).length+' 题，待核对题单独保留。'+
+  (skipped.length?'未识别页 '+skipped.slice(0,20).join('、'):'')+'\n'+warnings.slice(0,4).join('\n')+'\n继续导入？'))return
+ const name='快练 · '+(materialFile.files[0]?.name||'粘贴资料')+(all?'':' · 第 '+(pageNo+1)+' 页')
+ const item=describeBank({name,cat:'我的题库',icon:'练',bank},classNameInput.value,chapterInput.value)
+ const existing=state.custom.findIndex(b=>b.name===name&&b.courseName===item.courseName&&b.unitName===item.unitName&&b.bank.length===bank.length&&b.bank.every((q,n)=>q.question===bank[n].question&&q.source===bank[n].source&&q.reviewStatus===bank[n].reviewStatus&&JSON.stringify(q.evidence)===JSON.stringify(bank[n].evidence)&&q.explanation===bank[n].explanation&&
+ (q.source.includes('原文挖空')||JSON.stringify(q.options)===JSON.stringify(bank[n].options)&&String(q.choices)===String(bank[n].choices))))
+ if(existing>=0){trainer.close();start(banks.indexOf(state.custom[existing]));return}
+ state.custom.push(item)
+ if(!save()){state.custom.pop();return}
+ banks.push(item);chapterInput.value='';trainer.close();start(banks.length-1)
+}

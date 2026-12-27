@@ -1,1 +1,247 @@
-Ly8gUGFyc2UgYSB3aG9sZSBkb2N1bWVudCBiZWZvcmUgY2hvb3NpbmcgYSBwYWdlLiBRdWVzdGlvbiBudW1iZXJzIGFyZSBsb2NhbCB0byBhIGZpbGUuDQpjb25zdCBQYXBlcj0oKCk9PnsNCiBjb25zdCBzdGF0dXNlcz17c3ViamVjdGl2ZTon5aSn6aKYIMK3IOWNleeLrOiHquivhCcsZGlzcHV0ZWQ6J+etlOahiOacieS6ieiuricsbWlzc2luZzon57y65aSx562U5qGIJyxjb25mbGljdDon562U5qGI5Yay56qBJyxwbGFjZWhvbGRlcjon5Y2g5L2N6aKYJyxhbWJpZ3VvdXM6J+mimOWPt+S4jeaYjuaIlumHjeWkjScsbW9kZWw6J0FJIOaPkOWPluW+heaguOWvuScsaW52YWxpZDon562U5qGI5byC5bi4J30NCiBjb25zdCByZWFkeT1xPT4hcS5yZXZpZXdTdGF0dXMNCiBjb25zdCBsYWJlbD1hPT5hLm1hcCh4PT5sZXR0ZXJzW3hdKS5qb2luKCcnKQ0KIGNvbnN0IHBsYWNlaG9sZGVyPXM9Pi9eKD86W++8iCjjgJBbXVxzKik/KD865Y2g5L2NKD866aKYfOespik/KD86XHMqXGQrKT98KD865pys6aKYfOatpOmimHzpopjnm6586aKY5bmyfOmAiemhuSk/KD865pqC57y6fOW+heihpeWFqHzlvoXooaXlhYV85b6F5a6M5ZaEfOe8uuWksXzlvoXlvZXlhaV85b6F5pu/5o2ifOW+heihpeW9lXzljaDkvY0pfOW+heihpSg/OuWFhXzlvZV86aKYfOWFqCk/fOW+heWujOWWhHzpophb55uu5bmyXeW+heihpS4qfOmimOW5snzpopjnm67lhoXlrrl86YCJ6aG55YaF5a65fOeVpXzmmoLml6Dpopjnm6586KeB5Zu+fFRPRE98VEJEfFs/77yf4oCmLl/vvL8tXXsyLH0pKD86XHMqW++8iSnjgJFcXV0pP1vjgILvvIFdPyQvaS50ZXN0KHMudHJpbSgpKQ0KIGNvbnN0IHN1YmplY3RpdmU9cz0+L15b44CQ77yIXFtdPyg/OuWkp+mimHznroDnrZTpoph86K666L+w6aKYfOahiOS+i+WIhuaekOmimHznu7zlkIjliIbmnpDpoph86K6h566X6aKYfOadkOaWmeWIhuaekOmimCkoPzpb44CR77yJXF3vvJo6XHNcZOOAgV18JCkvLnRlc3QocykKIGNvbnN0IG1pc3NpbmdTdGVtPXM9Pi8oPzrnvLrlpLF857y65bCRfOacquaPkOS+m3zmmoLml6B85pegKSg/OuWOn+Wniz8pP+mimOW5snwoPzrpopjlubJ85Y6f6aKYfOmimOebrikoPzrnvLrlpLF857y65ryPfOacquaPkOS+m3zlvoXooaV85pqC57y6KXzljaDkvY3popgvLnRlc3QocykKIGNvbnN0IGRpc3B1dGVkPXM9Pi8oPzrnrZTmoYh85Yik5YiGfOatpOmimHzmnKzpopgpXHMqKD865a2Y5Zyo5LqJ6K6ufOacieS6ieiurnzkuonorq585a2Y55aRfOW+heaguOWunnzlvoXmoLjlr7l85LiN56Gu5a6aKXxb44CQ77yIXFtdKD865LqJ6K6u6aKYfOWtmOeWkXzmnInkuonorq4pW+OAke+8iVxdXS8udGVzdChzKQogY29uc3QgYmxhbms9cz0+L14oPzpbP++8n+KApi5f77y/4oCULV0rfOaXoHznlaV85LiN6K+mfOingeino+aekHzmmoLml6AoPzrnrZTmoYgpP3znvLrlpLF85b6F5a6afOW+heihpeWFhT985b6F5qC45a+5fOacquaPkOS+m3zmnKrnn6V8TlwvQXxUT0RPfFRCRCk/JC9pLnRlc3Qocy50cmltKCkpDQogY29uc3QgYmluYXJ5PS9eKD865a+5fOmUmXzmraPnoa586ZSZ6K+vfOKImnzDl3zinJN84pyXfFR8RnxUUlVFfEZBTFNFKSQvaQ0KIGZ1bmN0aW9uIGNob2ljZXMocmF3LG9wdHMpew0KICBsZXQgcz1yYXcubm9ybWFsaXplKCdORktDJykudHJpbSgpLnRvVXBwZXJDYXNlKCkucmVwbGFjZSgvXlvvvIgo44CQW118W++8iSnjgJFcXeOAgi5dJC9nLCcnKS5yZXBsYWNlKC9bLO+8jOOAgVxz77ybO10rL2csJycpDQogIGlmKGJpbmFyeS50ZXN0KHMpKXsNCiAgIGNvbnN0IGNvcnJlY3Q9L14o5a+5fOato+ehrnziiJp84pyTfFR8VFJVRSkkLy50ZXN0KHMpDQogICBjb25zdCBwb3M9b3B0cy5maW5kSW5kZXgoeD0+YmluYXJ5LnRlc3QoeCkmJi9eKOWvuXzmraPnoa584oiafOKck3xUfFRSVUUpJC9pLnRlc3QoeCk9PT1jb3JyZWN0KQ0KICAgaWYocG9zPj0wKXJldHVybiBbcG9zXQ0KICB9DQogIGlmKCFzfHxbLi4uc10uc29tZShjPT4hbGV0dGVycy5zbGljZSgwLG9wdHMubGVuZ3RoKS5pbmNsdWRlcyhjKSl8fG5ldyBTZXQocykuc2l6ZSE9PXMubGVuZ3RoKXJldHVybiBudWxsDQogIHJldHVybiBbLi4uc10uc29ydCgpLm1hcCh4PT5sZXR0ZXJzLmluZGV4T2YoeCkpDQogfQ0KIGZ1bmN0aW9uIG9yaWdpbk9mKHZhbHVlLGZhbGxiYWNrKXsNCiAgY29uc3Qgcz12YWx1ZS5yZXBsYWNlKC9ccy9nLCcnKQ0KICBjb25zdCBhbGlhc2VzPXsn6ICB5biI5Y6f6aKYJzpzb3VyY2VLaW5kc1sxXSwn5pWZ5p2Q5Y6f6aKYJzpzb3VyY2VLaW5kc1sxXSwn5pWZ5biI5Y6f6aKYJzpzb3VyY2VLaW5kc1sxXSwn5L2c5LiaJzpzb3VyY2VLaW5kc1swXX0NCiAgcmV0dXJuIHNvdXJjZUtpbmRzLmZpbmQoeD0+eC5yZXBsYWNlKC9ccy9nLCcnKT09PXMpfHwoT2JqZWN0Lmhhc093bihhbGlhc2VzLHMpP2FsaWFzZXNbc106ZmFsbGJhY2spDQogfQ0KIGZ1bmN0aW9uIHBhaXJzKHMpew0KICAvLyBSZXF1aXJlIHRoZSB3aG9sZSBsaW5lIHRvIGJlIGEga2V5LiBOZXZlciB6aXAgYW4gdW5udW1iZXJlZCBsaXN0IHRvIHRoZSBxdWVzdGlvbnMuDQogIGxldCBsaW5lPXMudHJpbSgpLnJlcGxhY2UoL15bfO+9nF18W3zvvZxdJC9nLCcnKS50cmltKCkNCiAgY29uc3QgcmFuZ2U9bGluZS5tYXRjaCgvXihcZCspXHMqWy1+4oCU772e6IezXVxzKihcZCspXHMqWzrvvJou44CBXT9ccyooW0EtSGEtaOKImsOXXHNdKykkLykNCiAgaWYocmFuZ2Upew0KICAgY29uc3QgcGFydHM9cmFuZ2VbM10ucmVwbGFjZSgvXHMvZywnJykNCiAgIHJldHVybiArcmFuZ2VbMl0tTnVtYmVyKHJhbmdlWzFdKSsxPT09cGFydHMubGVuZ3RoP1suLi5wYXJ0c10ubWFwKCh2LG4pPT5bK3JhbmdlWzFdK24sdl0pOltdDQogIH0NCiAgY29uc3QgcmU9L1vvvIgo44CQW10/KFxkezEsNX0pW++8iSnjgJFcXV0/XHMqKD86Wy7vvI7jgIE677yaKe+8iVwtfO+9nF1ccyopPyg/OlvvvIgo44CQW11ccyopPyjmraPnoa586ZSZ6K+vfOWvuXzplJl8VFJVRXxGQUxTRXxb4oiaw5finJPinJdURl18W0EtSO+8oS3vvKhdKD86W1xzLO+8jOOAgV0qW0EtSO+8oS3vvKhdKXswLDd9fFs/77yfLV0rfOW+heWumnznlaUpXHMqW++8iSnjgJFcXV0/KD89JHxbXHPjgIEs77yMO++8m+OAgnzvvZxcZCjvvIhdKS9pZw0KICBjb25zdCByZXN1bHQ9W10NCiAgbGV0IGVuZD0wDQogIGZvcihjb25zdCBtIG9mIGxpbmUubWF0Y2hBbGwocmUpKXsNCiAgIGlmKCEvXltcc+OAgSzvvIw777yb44CCfO+9nF0qJC8udGVzdChsaW5lLnNsaWNlKGVuZCxtLmluZGV4KSkpcmV0dXJuIFtdDQogICByZXN1bHQucHVzaChbK21bMV0sbVsyXV0pO2VuZD1tLmluZGV4K21bMF0ubGVuZ3RoDQogIH0NCiAgcmV0dXJuIHJlc3VsdC5sZW5ndGgmJi9eW1xz44CBLO+8jDvvvJvjgIJ8772cXSokLy50ZXN0KGxpbmUuc2xpY2UoZW5kKSk/cmVzdWx0OltdDQogfQ0KIGZ1bmN0aW9uIHNjYW4ocGFnZXMsZmlsZSxmYWxsYmFjayxsb2NrZWQ9ZmFsc2UscGFnZU9mZnNldD0wKXsNCiAgY29uc3QgcmVjb3Jkcz1bXSxrZXlzPVtdLGlzc3Vlcz1bXSx1c2VkPW5ldyBTZXQoKQ0KICBsZXQgcmVjPW51bGwsbGFzdE9wdD0tMSxtb2RlPScnLGluS2V5PWZhbHNlLHNlY3Rpb249Jycsa2V5U2VjdGlvbj0nJyxvcmlnaW49ZmFsbGJhY2ssY29sdW1ucz1udWxsLGxhc3RLZXk9bnVsbA0KICBjb25zdCB3aGVyZT0ocGFnZSxsaW5lKT0+ZmlsZSsnIMK3IOesrCAnK3BhZ2UrJyDpobUg56ysJytsaW5lKyfooYwnDQogIGZ1bmN0aW9uIGZsdXNoKCl7DQogICBpZihyZWMpew0KICAgIHJlYy5xdWVzdGlvbj1yZWMucXVlc3Rpb24udHJpbSgpDQogICAgcmVjLnNvdXJjZT13aGVyZShyZWMucGFnZSxyZWMubGluZSkrKHJlYy5lbmRQYWdlPnJlYy5wYWdlPycg6Iez56ysICcrcmVjLmVuZFBhZ2UrJyDpobUnOicnKQ0KICAgIHJlY29yZHMucHVzaChyZWMpDQogICB9DQogICByZWM9bnVsbDtsYXN0T3B0PS0xO21vZGU9JycNCiAgfQ0KICBmdW5jdGlvbiBiZWdpbihwYWdlLGxpbmUsbm89bnVsbCl7DQogICBmbHVzaCgpDQogICByZWM9e25vLHBhZ2UsZW5kUGFnZTpwYWdlLGxpbmUsc2VjdGlvbixvcmlnaW4sZmlsZU5hbWU6ZmlsZSxxdWVzdGlvbjonJyxvcHRpb25zOltdLGV4cGxhbmF0aW9uOicnLGV2aWRlbmNlOltdfQ0KICB9DQogIGZ1bmN0aW9uIGtleUxpbmUobGlzdCxsb2Mpew0KICAgZm9yKGNvbnN0IFtubyx2YWx1ZV0gb2YgbGlzdCl7DQogICAgbGFzdEtleT17bm8sdmFsdWUsd2hlcmU6bG9jLG1ldGhvZDon6ZuG5Lit562U5qGIJyxzZWN0aW9uOmtleVNlY3Rpb259DQogICAga2V5cy5wdXNoKGxhc3RLZXkpDQogICB9DQogIH0NCiAgZnVuY3Rpb24gcmVhZCh0ZXh0LHBhZ2UsbGluZU5vKXsNCiAgIGNvbnN0IHM9dGV4dC50cmltKCksbG9jPXdoZXJlKHBhZ2UsbGluZU5vKQ0KICAgaWYoIXN8fC9eKD8656ysXHMqXGQrXHMq6aG1KD86XHMq5YWxXHMqXGQrXHMq6aG1KT98Wy3igJRdXHMqXGQrXHMqWy3igJRdKSQvLnRlc3QocykpcmV0dXJuDQogICBsZXQgbQ0KICAgaWYoKG09cy5tYXRjaCgvXig/OumimOebruadpea6kHzmnaXmupB86aKY5rqQKVxzKls677yaXVxzKiguKykkLykpKXsNCiAgICBpZighbG9ja2VkKXsNCiAgICAgY29uc3Qga2luZD1vcmlnaW5PZihtWzFdLG51bGwpDQogICAgIGlmKGtpbmQpe29yaWdpbj1raW5kO3JldHVybn0NCiAgICB9DQogICAgaWYocmVjKXJlYy5ub3RlPXMNCiAgICByZXR1cm4NCiAgIH0NCiAgIGNvbnN0IGhlYWQ9cy5tYXRjaCgvXig/OlvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYFcZF0rW+OAgS7vvI5dXHMqKT8o5Y2V6aG56YCJ5oupfOWNlemAiXzlpJrpobnpgInmi6l85aSa6YCJfOWIpOaWrXzpgInmi6kp6aKYKD86XHMqW++8iChdLiopPyQvKQ0KICAgaWYoaGVhZCl7DQogICAgZmx1c2goKQ0KICAgIGNvbnN0IG5leHQ9aGVhZFsxXS5yZXBsYWNlKCfpobnpgInmi6knLCfpgIknKQ0KICAgIGlmKGluS2V5KWtleVNlY3Rpb249bmV4dA0KICAgIGVsc2Ugc2VjdGlvbj1uZXh0DQogICAgcmV0dXJuDQogICB9DQogICBpZigvXig/OuWPguiAg3zmoIflh4Z85q2j56GuKT/nrZTmoYhccypbOu+8ml0vLnRlc3Qocykpew0KICAgIGNvbnN0IHBhcnRzPXMuc3BsaXQoL1tcc++8jCzvvJs7XSsoPz0oPzrlj4LogIN85qCH5YeGfOato+ehrik/562U5qGIXHMqWzrvvJpdKS8pDQogICAgaWYocGFydHMubGVuZ3RoPjEpe2Zvcihjb25zdCBwYXJ0IG9mIHBhcnRzKXJlYWQocGFydCxwYWdlLGxpbmVObyk7cmV0dXJufQ0KICAgfQ0KICAgY29uc3QgbWFya2VyPS9e562U5qGI6Kej5p6QLy50ZXN0KHMpP251bGw6cy5yZXBsYWNlKC9e562UXHMqWzrvvJpdLywn562U5qGI77yaJykubWF0Y2goL14oPzpbIypdK1xzKik/W+OAkFxbXT9ccyooPzrlj4LogIN85qCH5YeGfOato+ehrnzpm4bkuK186K+V6aKYKT/nrZTmoYgoPzrmsYfmgLt85rGH57yWfOS4gOiniOihqD986KGofOWPiuino+aekHzkuI7op6PmnpApP1vjgJFcXV0/XHMqWzrvvJpdP1xzKiguKj8pXHMqJC8pDQogICBjb25zdCB0YWlsPW1hcmtlcj9tYXJrZXJbMV06cw0KICAgY29uc3QgbnVtYmVyaW5nPXMubWF0Y2goL17popjlj7dccypbOu+8ml0/XHMqKFtcZFxzLO+8jHzvvZzjgIFdKykkLykNCiAgIGlmKG51bWJlcmluZyl7DQogICAgZmx1c2goKTtpbktleT10cnVlO2NvbHVtbnM9bnVtYmVyaW5nWzFdLm1hdGNoKC9cZCsvZyk/Lm1hcChOdW1iZXIpDQogICAgdXNlZC5hZGQocGFnZSk7cmV0dXJuDQogICB9DQogICBpZihjb2x1bW5zKXsNCiAgICBjb25zdCB2YWxzPXRhaWwuc3BsaXQoL1tcc3zvvZws77yM44CBXSsvKS5maWx0ZXIoQm9vbGVhbikNCiAgICBpZih2YWxzLmxlbmd0aD09PWNvbHVtbnMubGVuZ3RoJiZ2YWxzLmV2ZXJ5KHg9PmJpbmFyeS50ZXN0KHgpfHwvXltBLUhhLWhdezEsOH0kLy50ZXN0KHgpfHxibGFuayh4KSkpew0KICAgICBrZXlMaW5lKGNvbHVtbnMubWFwKChuLGopPT5bbix2YWxzW2pdXSksbG9jKQ0KICAgICBjb2x1bW5zPW51bGw7dXNlZC5hZGQocGFnZSk7cmV0dXJuDQogICAgfQ0KICAgIGlzc3Vlcy5wdXNoKGxvYysnIMK3IOmimOWPt+S4juetlOahiOWIl+aVsOaIluagvOW8j+S4jeespu+8jOacqumhuuW6j+eMnOmFjScpO2NvbHVtbnM9bnVsbA0KICAgfQ0KICAgY29uc3QgYW5ub3RhdGVkPXRhaWwubWF0Y2goL14oLis/KVxzKig/OuOAkD/op6PmnpDjgJE/fOino+etlClccypbOu+8ml1ccyooLispJC8pDQogICBpZihhbm5vdGF0ZWQpew0KICAgIGNvbnN0IGVudHJ5PXBhaXJzKGFubm90YXRlZFsxXS50cmltKCkpDQogICAgaWYoZW50cnkubGVuZ3RoPT09MSl7DQogICAgIGZsdXNoKCk7aW5LZXk9dHJ1ZTtrZXlMaW5lKGVudHJ5LGxvYyk7bGFzdEtleS5leHBsYW5hdGlvbj1hbm5vdGF0ZWRbMl07dXNlZC5hZGQocGFnZSk7cmV0dXJuDQogICAgfQ0KICAgfQ0KICAgY29uc3Qgc2VxPS9eW++8iCjjgJBbXT9cZC8udGVzdCh0YWlsKT9wYWlycyh0YWlsKTpbXQ0KICAgaWYoc2VxLmxlbmd0aCYmKG1hcmtlcnx8aW5LZXl8fHNlcS5sZW5ndGg+MXx8cmVjPy5vcHRpb25zLmxlbmd0aD49Mnx8cmVjb3Jkcy5sZW5ndGgpKXsNCiAgICBmbHVzaCgpO2luS2V5PXRydWU7a2V5TGluZShzZXEsbG9jKTt1c2VkLmFkZChwYWdlKTtyZXR1cm4NCiAgIH0NCiAgIGlmKG1hcmtlciYmIXRhaWwpew0KICAgIGlmKHJlYyYmL+etlOahiFxzKls677yaXVxzKiQvLnRlc3QocykmJiEvXi4q562U5qGIKD865rGH5oC7fOihqCkvLnRlc3Qocykpe21vZGU9J2F3YWl0Jzt1c2VkLmFkZChwYWdlKTtyZXR1cm59DQogICAgZmx1c2goKTtpbktleT10cnVlO2tleVNlY3Rpb249Jyc7dXNlZC5hZGQocGFnZSk7cmV0dXJuDQogICB9DQogICBpZihpbktleSl7DQogICAgdXNlZC5hZGQocGFnZSkNCiAgICBpZihsYXN0S2V5JiYvXijop6PmnpB86K+05piOfOino+etlClccypbOu+8ml0vLnRlc3QocykpbGFzdEtleS5leHBsYW5hdGlvbj1zLnJlcGxhY2UoL14uKj9bOu+8ml1ccyovLCcnKQ0KICAgIGVsc2UgaXNzdWVzLnB1c2gobG9jKycgwrcg6ZuG5Lit562U5qGI5qC85byP5oiW6aKY5Y+35LiN5piO77yM6K+35qC45a+5ICcrcy5zbGljZSgwLDYwKSkNCiAgICByZXR1cm4NCiAgIH0NCiAgIGlmKG1hcmtlciYmcmVjJiYhcmVjLmV2aWRlbmNlLmxlbmd0aCYmL14oPzpbQS1IYS1o4oiaw5ddK1tccyzvvIzjgIE777ybXSspK1tBLUhhLWjiiJrDl10rJC8udGVzdCh0YWlsKSYmcmVjb3Jkcy5zb21lKHI9PnIubm8hPW51bGwmJiFyLmV2aWRlbmNlLmxlbmd0aCkpew0KICAgIC8vIEEgYmFyZSBzZXF1ZW5jZSBjb3VsZCBhbHNvIGJlIGEgbXVsdGktc2VsZWN0IGFuc3dlci4gS2VlcCBpdCBhcyB1bmFzc2lnbmVkIGV2aWRlbmNlLg0KICAgIGNvbnN0IGdyb3VwPXJlY29yZHMuZmlsdGVyKHI9PnIubm8hPW51bGwmJiFyLmV2aWRlbmNlLmxlbmd0aCkNCiAgICBmb3IoY29uc3Qgcm93IG9mIFsuLi5ncm91cCxyZWNdKXsNCiAgICAgcm93LmFtYmlndW91cz10cnVlDQogICAgIHJvdy5ldmlkZW5jZS5wdXNoKHt2YWx1ZTp0YWlsLHdoZXJlOmxvYyxtZXRob2Q6J+aXoOmimOWPt+WAmemAiSd9KQ0KICAgIH0NCiAgICB1c2VkLmFkZChwYWdlKTttb2RlPSdhbnN3ZXInO3JldHVybg0KICAgfQ0KICAgaWYobWFya2VyfHxtb2RlPT09J2F3YWl0JyYmL14oPzpbYS1oQS1ILO+8jOOAgVxzXSt85a+5fOmUmXzmraPnoa586ZSZ6K+vfOKImnzDlykkLy50ZXN0KHMpKXsNCiAgICB1c2VkLmFkZChwYWdlKQ0KICAgIGlmKCFyZWMpe2lzc3Vlcy5wdXNoKGxvYysnIMK3IOWtpOeri+etlOahiO+8jOivt+aguOWvuScpO3JldHVybn0NCiAgICByZWMuZXZpZGVuY2UucHVzaCh7dmFsdWU6YW5ub3RhdGVkP2Fubm90YXRlZFsxXS50cmltKCk6dGFpbCx3aGVyZTpsb2MsbWV0aG9kOifpopjlhoXnrZTmoYgnfSkNCiAgICBpZihhbm5vdGF0ZWQpcmVjLmV4cGxhbmF0aW9uPWFubm90YXRlZFsyXQ0KICAgIG1vZGU9J2Fuc3dlcic7cmV0dXJuDQogICB9DQogICBpZigobT1zLm1hdGNoKC9eW+OAkFxbXT8oPzrnrZTmoYgpP+ino+aekFvjgJFcXV0/XHMqWzrvvJpdP1xzKiguKikkLykpKXsNCiAgICBpZihyZWMpe3JlYy5leHBsYW5hdGlvbis9KHJlYy5leHBsYW5hdGlvbj8nXG4nOicnKSttWzFdO21vZGU9J2V4cGxhbmF0aW9uJzt1c2VkLmFkZChwYWdlKX0NCiAgICByZXR1cm4NCiAgIH0NCiAgIGNvbnN0IGlubGluZT1zLmluY2x1ZGVzKCfnrZTmoYgnKSYmcy5tYXRjaCgvXiguKz8pXHMqKD8644CQKD865q2j56GufOWPguiAgyk/562U5qGI44CRfCg/Ouato+ehrnzlj4LogIMpP+etlOahiFxzKls677yaXSlccyooLispJC8pDQogICBpZihpbmxpbmUmJmlubGluZVsxXS5sZW5ndGg8NTAwMCYmIS9eKD866Kej562UfOino+aekCkvLnRlc3QocykmJm1vZGUhPT0nZXhwbGFuYXRpb24nKXsNCiAgICByZWFkKGlubGluZVsxXSxwYWdlLGxpbmVObyk7cmVhZCgn562U5qGI77yaJytpbmxpbmVbMl0scGFnZSxsaW5lTm8pO3JldHVybg0KICAgfQ0KICAgY29uc3Qgc3RhcnQ9cy5tYXRjaCgvXig/OuesrFxzKihcZCspXHMq6aKYXHMqWzrvvJou44CBXT98W++8iChdKFxkKylb77yJKV18KFxkKylccyooPzpb44CB77yOKe+8iV18Wy5dKD8hXGQpKSlccyooLiopJC8pDQogICBpZihzdGFydHx8bW9kZT09PSdhbnN3ZXInfHwhcmVjKWJlZ2luKHBhZ2UsbGluZU5vLHN0YXJ0Pysoc3RhcnRbMV18fHN0YXJ0WzJdfHxzdGFydFszXSk6bnVsbCkNCiAgIGNvbnN0IGJvZHk9c3RhcnQ/c3RhcnRbNF06cw0KICAgcmVjLmVuZFBhZ2U9cGFnZQ0KICAgaWYobW9kZT09PSdleHBsYW5hdGlvbicpe3JlYy5leHBsYW5hdGlvbis9J1xuJyt0ZXh0O3JldHVybn0NCiAgIGNvbnN0IGNodW5rcz1ib2R5LnNwbGl0KC8oPzw9XHMpKD89W0EtSO+8oS3vvKhdW+OAgS7vvI4p77yJOu+8ml1ccypcUykvKQ0KICAgZm9yKGNvbnN0IGNodW5rIG9mIGNodW5rcyl7DQogICAgY29uc3Qgb3B0PWNodW5rLnRyaW0oKS5tYXRjaCgvXihbQS1I77yhLe+8qF0pW+OAgS7vvI4p77yJOu+8ml1ccyooLiopJC9pKQ0KICAgIGlmKG9wdCl7DQogICAgIGxhc3RPcHQ9bGV0dGVycy5pbmRleE9mKG9wdFsxXS5ub3JtYWxpemUoJ05GS0MnKS50b1VwcGVyQ2FzZSgpKQ0KICAgICBpZihsYXN0T3B0IGluIHJlYy5vcHRpb25zKXJlYy5iYWQ9dHJ1ZQ0KICAgICByZWMub3B0aW9uc1tsYXN0T3B0XT1vcHRbMl07bW9kZT0nb3B0aW9uJw0KICAgIH1lbHNlIGlmKG1vZGU9PT0nb3B0aW9uJyl7DQogICAgIHJlYy5vcHRpb25zW2xhc3RPcHRdKz0ocmVjLm9wdGlvbnNbbGFzdE9wdF0/J1xuJzonJykrY2h1bmsudHJpbSgpDQogICAgfWVsc2V7DQogICAgIHJlYy5xdWVzdGlvbis9KHJlYy5xdWVzdGlvbj8nXG4nOicnKStjaHVuay50cmltKCkNCiAgICB9DQogICB9DQogIH0NCiAgcGFnZXMuZm9yRWFjaCgodGV4dCxuKT0+dGV4dC5yZXBsYWNlKC9cclxuPy9nLCdcbicpLnNwbGl0KCdcbicpLmZvckVhY2goKGxpbmUsaSk9PnJlYWQobGluZSxuKzErcGFnZU9mZnNldCxpKzEpKSkNCiAgZmx1c2goKQ0KICBjb25zdCBudW1iZXJlZD1uZXcgTWFwKCkNCiAgZm9yKGNvbnN0IHIgb2YgcmVjb3Jkcyl7DQogICBpZihyLm5vPT1udWxsKWNvbnRpbnVlDQogICBpZighbnVtYmVyZWQuaGFzKHIubm8pKW51bWJlcmVkLnNldChyLm5vLFtdKQ0KICAgbnVtYmVyZWQuZ2V0KHIubm8pLnB1c2gocikNCiAgfQ0KICBmb3IoY29uc3QgayBvZiBrZXlzKXsNCiAgIGNvbnN0IGNhbmRpZGF0ZXM9KG51bWJlcmVkLmdldChrLm5vKXx8W10pLmZpbHRlcihyPT4hay5zZWN0aW9ufHxrLnNlY3Rpb249PT1yLnNlY3Rpb24pDQogICBpZighY2FuZGlkYXRlcy5sZW5ndGgpe2lzc3Vlcy5wdXNoKGsud2hlcmUrJyDCtyDmnKrljLnphY3liLDnrKwgJytrLm5vKycg6aKY77yM562U5qGIICcray52YWx1ZSk7Y29udGludWV9DQogICBmb3IoY29uc3QgciBvZiBjYW5kaWRhdGVzKXsNCiAgICBpZihjYW5kaWRhdGVzLmxlbmd0aD4xKXIuYW1iaWd1b3VzPXRydWUNCiAgICByLmV2aWRlbmNlLnB1c2goey4uLmssbWV0aG9kOmNhbmRpZGF0ZXMubGVuZ3RoPjE/J+WQjOWPt+WAmemAiSc6ay5tZXRob2R9KQ0KICAgIGlmKGsuZXhwbGFuYXRpb24mJiFyLmV4cGxhbmF0aW9uJiZjYW5kaWRhdGVzLmxlbmd0aD09PTEpci5leHBsYW5hdGlvbj1rLmV4cGxhbmF0aW9uDQogICB9DQogIH0NCiAgY29uc3QgcXVlc3Rpb25zPXJlY29yZHMuZmlsdGVyKHI9PnIub3B0aW9ucy5sZW5ndGh8fHIuZXZpZGVuY2UubGVuZ3RofHxwbGFjZWhvbGRlcihyLnF1ZXN0aW9uKXx8c3ViamVjdGl2ZShyLnF1ZXN0aW9uKXx8bWlzc2luZ1N0ZW0oci5xdWVzdGlvbil8fHIubm8hPW51bGwmJihyLnNlY3Rpb258fGtleXMubGVuZ3RofHwvW++8nz/vvIgoXVxzKlvvvIkpXT8kLy50ZXN0KHIucXVlc3Rpb24pKSkNCiAgZm9yKGNvbnN0IHIgb2YgcXVlc3Rpb25zKXsNCiAgIGZvcihsZXQgcD1yLnBhZ2U7cDw9ci5lbmRQYWdlO3ArKyl1c2VkLmFkZChwKQ0KICB9DQogIHJldHVybiB7cmVjb3JkczpxdWVzdGlvbnMsaXNzdWVzLHVzZWQsc3RydWN0dXJlZDohIShxdWVzdGlvbnMubGVuZ3RofHxrZXlzLmxlbmd0aHx8aW5LZXkpfQ0KIH0NCiBmdW5jdGlvbiBhc3NlbWJsZShyZWNvcmRzKXsNCiAgY29uc3QgZ3JvdXBzPW5ldyBNYXAoKSxpc3N1ZXM9W10sYmFuaz1bXQ0KICBsZXQgZHVwZXM9MA0KICBmb3IoY29uc3QgciBvZiByZWNvcmRzKXsNCiAgIGNvbnN0IG9wdHM9QXJyYXkuZnJvbShyLm9wdGlvbnMseD0+KHh8fCcnKS50cmltKCkpDQogICB3aGlsZShvcHRzLmxlbmd0aCYmIW9wdHMuYXQoLTEpKW9wdHMucG9wKCkNCiAgIGlmKCFvcHRzLmxlbmd0aCYmKHIuc2VjdGlvbj09PSfliKTmlq0nfHxyLmV2aWRlbmNlLnNvbWUoeD0+YmluYXJ5LnRlc3QoeC52YWx1ZSkpKSlvcHRzLnB1c2goJ+ato+ehricsJ+mUmeivrycpDQogICBjb25zdCBzdHViPXBsYWNlaG9sZGVyKHIucXVlc3Rpb24pfHxtaXNzaW5nU3RlbShyLnF1ZXN0aW9uKXx8b3B0cy5zb21lKHBsYWNlaG9sZGVyKQogICBjb25zdCBlc3NheT1zdWJqZWN0aXZlKHIucXVlc3Rpb24pDQogICBpZighci5xdWVzdGlvbnx8b3B0cy5sZW5ndGg+OHx8KCFzdHViJiYhZXNzYXkmJihyLmJhZHx8b3B0cy5sZW5ndGg8Mnx8b3B0cy5zb21lKHg9PiF4KXx8bmV3IFNldChvcHRzKS5zaXplIT09b3B0cy5sZW5ndGgpKSl7DQogICAgaXNzdWVzLnB1c2goci5zb3VyY2UrJyDCtyDmo4Dmn6XpopjlubLjgIHov57nu63kuJTkuI3lkIznmoTpgInpobnjgIAnK3IucXVlc3Rpb24uc2xpY2UoMCw0MikpO2NvbnRpbnVlDQogICB9DQogICBjb25zdCBpZD1KU09OLnN0cmluZ2lmeShbci5xdWVzdGlvbixvcHRzLHIub3JpZ2luLHN0dWJ8fGVzc2F5P3Iuc291cmNlOm51bGxdKQ0KICAgbGV0IGdyb3VwPWdyb3Vwcy5nZXQoaWQpDQogICBpZighZ3JvdXApew0KICAgIGdyb3VwPXtyLG9wdHMsc3R1YixldmlkZW5jZTpbXSxsb2NhdGlvbnM6W10sdmVyc2lvbnM6bmV3IFNldCgpfQ0KICAgIGdyb3Vwcy5zZXQoaWQsZ3JvdXApDQogICB9DQogICBjb25zdCBldj1yLmV2aWRlbmNlLm1hcChlPT4oey4uLmUsb3JpZ2luOnIub3JpZ2lufSkpDQogICBjb25zdCBmaW5nZXJwcmludD1ldi5tYXAoZT0+Y2hvaWNlcyhlLnZhbHVlLG9wdHMpPy5qb2luKCl8fGUudmFsdWUpLnNvcnQoKS5qb2luKCd8JykNCiAgIGlmKGdyb3VwLnZlcnNpb25zLmhhcyhmaW5nZXJwcmludCkpZHVwZXMrKw0KICAgZ3JvdXAudmVyc2lvbnMuYWRkKGZpbmdlcnByaW50KQ0KICAgZ3JvdXAuZGlzcHV0ZWR8fD1bci5xdWVzdGlvbixyLm5vdGUsci5leHBsYW5hdGlvbiwuLi5vcHRzLC4uLmV2Lm1hcChlPT5lLnZhbHVlKV0uc29tZShzPT5zJiZkaXNwdXRlZChzKSkKICAgZ3JvdXAuYW1iaWd1b3VzfHw9ci5hbWJpZ3VvdXMNCiAgIGdyb3VwLmxvY2F0aW9ucy5wdXNoKFtyLnNvdXJjZSxyLm5vdGVdLmZpbHRlcihCb29sZWFuKS5qb2luKCcgwrcgJykpDQogICBmb3IoY29uc3QgZSBvZiBldilncm91cC5ldmlkZW5jZS5wdXNoKHsuLi5lLC4uLihyLmV4cGxhbmF0aW9uJiYhZS5leHBsYW5hdGlvbj97ZXhwbGFuYXRpb246ci5leHBsYW5hdGlvbn06e30pfSkNCiAgfQ0KICBmb3IoY29uc3Qge3Isb3B0cyxzdHViLGV2aWRlbmNlLGxvY2F0aW9ucyxhbWJpZ3VvdXMsZGlzcHV0ZWQ6ZmxhZ2dlZH0gb2YgZ3JvdXBzLnZhbHVlcygpKXsNCiAgIGNvbnN0IGRlZmluZWQ9ZXZpZGVuY2UuZmlsdGVyKGU9PiFibGFuayhlLnZhbHVlKSkNCiAgIGNvbnN0IHZhbGlkPWRlZmluZWQubWFwKGU9PmNob2ljZXMoZS52YWx1ZSxvcHRzKSkNCiAgIGNvbnN0IGRpc3RpbmN0PW5ldyBTZXQodmFsaWQuZmlsdGVyKEJvb2xlYW4pLm1hcChsYWJlbCkpDQogICBjb25zdCBzdGF0dXM9c3R1Yj8ncGxhY2Vob2xkZXInOnN1YmplY3RpdmUoci5xdWVzdGlvbik/J3N1YmplY3RpdmUnOmZsYWdnZWQ/J2Rpc3B1dGVkJzphbWJpZ3VvdXM/J2FtYmlndW91cyc6IWRlZmluZWQubGVuZ3RoPydtaXNzaW5nJzpkaXN0aW5jdC5zaXplPjE/J2NvbmZsaWN0JzoNCiAgICB2YWxpZC5pbmNsdWRlcyhudWxsKT8naW52YWxpZCc6ci5vcmlnaW49PT1zb3VyY2VLaW5kc1s0XT8nbW9kZWwnOicnDQogICBjb25zdCBleHBsYW5hdGlvbj1yLmV4cGxhbmF0aW9ufHxkZWZpbmVkLmZpbmQoZT0+ZS5leHBsYW5hdGlvbik/LmV4cGxhbmF0aW9ufHwnJw0KICAgaWYoc3RhdHVzKWlzc3Vlcy5wdXNoKHIuc291cmNlKycgwrcgJytzdGF0dXNlc1tzdGF0dXNdKyfjgIAnK3IucXVlc3Rpb24uc2xpY2UoMCw0NCkpDQogICBpZihzdGF0dXM9PT0naW52YWxpZCcmJmRlZmluZWQubGVuZ3RoPT09MSYmL15bQS1IYS1oXSQvLnRlc3QoZGVmaW5lZFswXS52YWx1ZSkpY29udGludWUNCiAgIGNvbnN0IGNvcnJlY3Q9c3RhdHVzP1tdOnZhbGlkWzBdDQogICBjb25zdCByZWY9ZGVmaW5lZFswXT8udmFsdWV8fCcnDQogICBjb25zdCBxPXN0YW1wKHtxdWVzdGlvbjpyLnF1ZXN0aW9uLG9wdGlvbnM6b3B0cyxhbnN3ZXI6Y29ycmVjdFswXT8/bnVsbCxjaG9pY2VzOmNvcnJlY3QsZXhwbGFuYXRpb24sDQogICAgb3JpZ2luYWxBbnN3ZXI6IXN0YXR1cz9yZWY6Jycsc291cmNlOmxvY2F0aW9uc1swXSxlbmRQYWdlOnIuZW5kUGFnZSwNCiAgICBudW1iZXI6ci5ubyxsb2NhdGlvbnMsZXZpZGVuY2V9LHIub3JpZ2luLHIuZmlsZU5hbWUsci5wYWdlKQ0KICAgaWYoc3RhdHVzKXsKICAgIGlmKFsncGxhY2Vob2xkZXInLCdkaXNwdXRlZCcsJ2NvbmZsaWN0JywnYW1iaWd1b3VzJywnc3ViamVjdGl2ZSddLmluY2x1ZGVzKHN0YXR1cykpewogICAgIHEuZGVjbGFyZWRPcmlnaW49cS5vcmlnaW4KICAgICBxLm9yaWdpbj1zdGF0dXNlc1tzdGF0dXNdCiAgICAgcS5zb3VyY2U9cS5vcmlnaW4rJyDCtyAnK2xvY2F0aW9uc1swXQogICAgfQogICAgcS5yZXZpZXdTdGF0dXM9c3RhdHVzO3EuYmFzaXM9c3RhdHVzZXNbc3RhdHVzXSsn77yM6ZyA5Lq65bel5qC45a+5J30NCiAgIGVsc2UgaWYoZGVmaW5lZC5sZW5ndGg+MSlxLnJlcGVhdGVkQW5zd2Vycz1kZWZpbmVkLmxlbmd0aC0xDQogICBiYW5rLnB1c2gocSkNCiAgfQ0KICByZXR1cm4ge2JhbmssaXNzdWVzLGR1cGVzfQ0KIH0NCiByZXR1cm4ge3NjYW4sYXNzZW1ibGUscmVhZHksbGFiZWwsY2hvaWNlcyxzdGF0dXNlcyxvcmlnaW5PZn0NCn0pKCkNCg0K
+// Parse a whole document before choosing a page. Question numbers are local to a file.
+const Paper=(()=>{
+ const statuses={subjective:'大题 · 单独自评',disputed:'答案有争议',missing:'缺失答案',conflict:'答案冲突',placeholder:'占位题',ambiguous:'题号不明或重复',model:'AI 提取待核对',invalid:'答案异常'}
+ const ready=q=>!q.reviewStatus
+ const label=a=>a.map(x=>letters[x]).join('')
+ const placeholder=s=>/^(?:[（(【[]\s*)?(?:占位(?:题|符)?(?:\s*\d+)?|(?:本题|此题|题目|题干|选项)?(?:暂缺|待补全|待补充|待完善|缺失|待录入|待替换|待补录|占位)|待补(?:充|录|题|全)?|待完善|题[目干]待补.*|题干|题目内容|选项内容|略|暂无题目|见图|TODO|TBD|[?？…._＿-]{2,})(?:\s*[）)】\]])?[。！]?$/i.test(s.trim())
+ const subjective=s=>/^[【（\[]?(?:大题|简答题|论述题|案例分析题|综合分析题|计算题|材料分析题)(?:[】）\]：:\s\d、]|$)/.test(s)
+ const missingStem=s=>/(?:缺失|缺少|未提供|暂无|无)(?:原始?)?题干|(?:题干|原题|题目)(?:缺失|缺漏|未提供|待补|暂缺)|占位题/.test(s)
+ const disputed=s=>/(?:答案|判分|此题|本题)\s*(?:存在争议|有争议|争议|存疑|待核实|待核对|不确定)|[【（\[](?:争议题|存疑|有争议)[】）\]]/.test(s)
+ const blank=s=>/^(?:[?？…._＿—-]+|无|略|不详|见解析|暂无(?:答案)?|缺失|待定|待补充?|待核对|未提供|未知|N\/A|TODO|TBD)?$/i.test(s.trim())
+ const binary=/^(?:对|错|正确|错误|√|×|✓|✗|T|F|TRUE|FALSE)$/i
+ function choices(raw,opts){
+  let s=raw.normalize('NFKC').trim().toUpperCase().replace(/^[（(【[]|[）)】\]。.]$/g,'').replace(/[,，、\s；;]+/g,'')
+  if(binary.test(s)){
+   const correct=/^(对|正确|√|✓|T|TRUE)$/.test(s)
+   const pos=opts.findIndex(x=>binary.test(x)&&/^(对|正确|√|✓|T|TRUE)$/i.test(x)===correct)
+   if(pos>=0)return [pos]
+  }
+  if(!s||[...s].some(c=>!letters.slice(0,opts.length).includes(c))||new Set(s).size!==s.length)return null
+  return [...s].sort().map(x=>letters.indexOf(x))
+ }
+ function originOf(value,fallback){
+  const s=value.replace(/\s/g,'')
+  const aliases={'老师原题':sourceKinds[1],'教材原题':sourceKinds[1],'教师原题':sourceKinds[1],'作业':sourceKinds[0]}
+  return sourceKinds.find(x=>x.replace(/\s/g,'')===s)||(Object.hasOwn(aliases,s)?aliases[s]:fallback)
+ }
+ function pairs(s){
+  // Require the whole line to be a key. Never zip an unnumbered list to the questions.
+  let line=s.trim().replace(/^[|｜]|[|｜]$/g,'').trim()
+  const range=line.match(/^(\d+)\s*[-~—～至]\s*(\d+)\s*[:：.、]?\s*([A-Ha-h√×\s]+)$/)
+  if(range){
+   const parts=range[3].replace(/\s/g,'')
+   return +range[2]-Number(range[1])+1===parts.length?[...parts].map((v,n)=>[+range[1]+n,v]):[]
+  }
+  const re=/[（(【[]?(\d{1,5})[）)】\]]?\s*(?:[.．、:：)）\-|｜]\s*)?(?:[（(【[]\s*)?(正确|错误|对|错|TRUE|FALSE|[√×✓✗TF]|[A-HＡ-Ｈ](?:[\s,，、]*[A-HＡ-Ｈ]){0,7}|[?？-]+|待定|略)\s*[）)】\]]?(?=$|[\s、,，;；。|｜\d(（])/ig
+  const result=[]
+  let end=0
+  for(const m of line.matchAll(re)){
+   if(!/^[\s、,，;；。|｜]*$/.test(line.slice(end,m.index)))return []
+   result.push([+m[1],m[2]]);end=m.index+m[0].length
+  }
+  return result.length&&/^[\s、,，;；。|｜]*$/.test(line.slice(end))?result:[]
+ }
+ function scan(pages,file,fallback,locked=false,pageOffset=0){
+  const records=[],keys=[],issues=[],used=new Set()
+  let rec=null,lastOpt=-1,mode='',inKey=false,section='',keySection='',origin=fallback,columns=null,lastKey=null
+  const where=(page,line)=>file+' · 第 '+page+' 页 第'+line+'行'
+  function flush(){
+   if(rec){
+    rec.question=rec.question.trim()
+    rec.source=where(rec.page,rec.line)+(rec.endPage>rec.page?' 至第 '+rec.endPage+' 页':'')
+    records.push(rec)
+   }
+   rec=null;lastOpt=-1;mode=''
+  }
+  function begin(page,line,no=null){
+   flush()
+   rec={no,page,endPage:page,line,section,origin,fileName:file,question:'',options:[],explanation:'',evidence:[]}
+  }
+  function keyLine(list,loc){
+   for(const [no,value] of list){
+    lastKey={no,value,where:loc,method:'集中答案',section:keySection}
+    keys.push(lastKey)
+   }
+  }
+  function read(text,page,lineNo){
+   const s=text.trim(),loc=where(page,lineNo)
+   if(!s||/^(?:第\s*\d+\s*页(?:\s*共\s*\d+\s*页)?|[-—]\s*\d+\s*[-—])$/.test(s))return
+   let m
+   if((m=s.match(/^(?:题目来源|来源|题源)\s*[:：]\s*(.+)$/))){
+    if(!locked){
+     const kind=originOf(m[1],null)
+     if(kind){origin=kind;return}
+    }
+    if(rec)rec.note=s
+    return
+   }
+   const head=s.match(/^(?:[一二三四五六七八九十\d]+[、.．]\s*)?(单项选择|单选|多项选择|多选|判断|选择)题(?:\s*[（(].*)?$/)
+   if(head){
+    flush()
+    const next=head[1].replace('项选择','选')
+    if(inKey)keySection=next
+    else section=next
+    return
+   }
+   if(/^(?:参考|标准|正确)?答案\s*[:：]/.test(s)){
+    const parts=s.split(/[\s，,；;]+(?=(?:参考|标准|正确)?答案\s*[:：])/)
+    if(parts.length>1){for(const part of parts)read(part,page,lineNo);return}
+   }
+   const marker=/^答案解析/.test(s)?null:s.replace(/^答\s*[:：]/,'答案：').match(/^(?:[#*]+\s*)?[【\[]?\s*(?:参考|标准|正确|集中|试题)?答案(?:汇总|汇编|一览表?|表|及解析|与解析)?[】\]]?\s*[:：]?\s*(.*?)\s*$/)
+   const tail=marker?marker[1]:s
+   const numbering=s.match(/^题号\s*[:：]?\s*([\d\s,，|｜、]+)$/)
+   if(numbering){
+    flush();inKey=true;columns=numbering[1].match(/\d+/g)?.map(Number)
+    used.add(page);return
+   }
+   if(columns){
+    const vals=tail.split(/[\s|｜,，、]+/).filter(Boolean)
+    if(vals.length===columns.length&&vals.every(x=>binary.test(x)||/^[A-Ha-h]{1,8}$/.test(x)||blank(x))){
+     keyLine(columns.map((n,j)=>[n,vals[j]]),loc)
+     columns=null;used.add(page);return
+    }
+    issues.push(loc+' · 题号与答案列数或格式不符，未顺序猜配');columns=null
+   }
+   const annotated=tail.match(/^(.+?)\s*(?:【?解析】?|解答)\s*[:：]\s*(.+)$/)
+   if(annotated){
+    const entry=pairs(annotated[1].trim())
+    if(entry.length===1){
+     flush();inKey=true;keyLine(entry,loc);lastKey.explanation=annotated[2];used.add(page);return
+    }
+   }
+   const seq=/^[（(【[]?\d/.test(tail)?pairs(tail):[]
+   if(seq.length&&(marker||inKey||seq.length>1||rec?.options.length>=2||records.length)){
+    flush();inKey=true;keyLine(seq,loc);used.add(page);return
+   }
+   if(marker&&!tail){
+    if(rec&&/答案\s*[:：]\s*$/.test(s)&&!/^.*答案(?:汇总|表)/.test(s)){mode='await';used.add(page);return}
+    flush();inKey=true;keySection='';used.add(page);return
+   }
+   if(inKey){
+    used.add(page)
+    if(lastKey&&/^(解析|说明|解答)\s*[:：]/.test(s))lastKey.explanation=s.replace(/^.*?[:：]\s*/,'')
+    else issues.push(loc+' · 集中答案格式或题号不明，请核对 '+s.slice(0,60))
+    return
+   }
+   if(marker&&rec&&!rec.evidence.length&&/^(?:[A-Ha-h√×]+[\s,，、;；]+)+[A-Ha-h√×]+$/.test(tail)&&records.some(r=>r.no!=null&&!r.evidence.length)){
+    // A bare sequence could also be a multi-select answer. Keep it as unassigned evidence.
+    const group=records.filter(r=>r.no!=null&&!r.evidence.length)
+    for(const row of [...group,rec]){
+     row.ambiguous=true
+     row.evidence.push({value:tail,where:loc,method:'无题号候选'})
+    }
+    used.add(page);mode='answer';return
+   }
+   if(marker||mode==='await'&&/^(?:[a-hA-H,，、\s]+|对|错|正确|错误|√|×)$/.test(s)){
+    used.add(page)
+    if(!rec){issues.push(loc+' · 孤立答案，请核对');return}
+    rec.evidence.push({value:annotated?annotated[1].trim():tail,where:loc,method:'题内答案'})
+    if(annotated)rec.explanation=annotated[2]
+    mode='answer';return
+   }
+   if((m=s.match(/^[【\[]?(?:答案)?解析[】\]]?\s*[:：]?\s*(.*)$/))){
+    if(rec){rec.explanation+=(rec.explanation?'\n':'')+m[1];mode='explanation';used.add(page)}
+    return
+   }
+   const inline=s.includes('答案')&&s.match(/^(.+?)\s*(?:【(?:正确|参考)?答案】|(?:正确|参考)?答案\s*[:：])\s*(.+)$/)
+   if(inline&&inline[1].length<5000&&!/^(?:解答|解析)/.test(s)&&mode!=='explanation'){
+    read(inline[1],page,lineNo);read('答案：'+inline[2],page,lineNo);return
+   }
+   const start=s.match(/^(?:第\s*(\d+)\s*题\s*[:：.、]?|[（(](\d+)[）)]|(\d+)\s*(?:[、．)）]|[.](?!\d)))\s*(.*)$/)
+   if(start||mode==='answer'||!rec)begin(page,lineNo,start?+(start[1]||start[2]||start[3]):null)
+   const body=start?start[4]:s
+   rec.endPage=page
+   if(mode==='explanation'){rec.explanation+='\n'+text;return}
+   const chunks=body.split(/(?<=\s)(?=[A-HＡ-Ｈ][、.．)）:：]\s*\S)/)
+   for(const chunk of chunks){
+    const opt=chunk.trim().match(/^([A-HＡ-Ｈ])[、.．)）:：]\s*(.*)$/i)
+    if(opt){
+     lastOpt=letters.indexOf(opt[1].normalize('NFKC').toUpperCase())
+     if(lastOpt in rec.options)rec.bad=true
+     rec.options[lastOpt]=opt[2];mode='option'
+    }else if(mode==='option'){
+     rec.options[lastOpt]+=(rec.options[lastOpt]?'\n':'')+chunk.trim()
+    }else{
+     rec.question+=(rec.question?'\n':'')+chunk.trim()
+    }
+   }
+  }
+  pages.forEach((text,n)=>text.replace(/\r\n?/g,'\n').split('\n').forEach((line,i)=>read(line,n+1+pageOffset,i+1)))
+  flush()
+  const numbered=new Map()
+  for(const r of records){
+   if(r.no==null)continue
+   if(!numbered.has(r.no))numbered.set(r.no,[])
+   numbered.get(r.no).push(r)
+  }
+  for(const k of keys){
+   const candidates=(numbered.get(k.no)||[]).filter(r=>!k.section||k.section===r.section)
+   if(!candidates.length){issues.push(k.where+' · 未匹配到第 '+k.no+' 题，答案 '+k.value);continue}
+   for(const r of candidates){
+    if(candidates.length>1)r.ambiguous=true
+    r.evidence.push({...k,method:candidates.length>1?'同号候选':k.method})
+    if(k.explanation&&!r.explanation&&candidates.length===1)r.explanation=k.explanation
+   }
+  }
+  const questions=records.filter(r=>r.options.length||r.evidence.length||placeholder(r.question)||subjective(r.question)||missingStem(r.question)||r.no!=null&&(r.section||keys.length||/[？?（(]\s*[）)]?$/.test(r.question)))
+  for(const r of questions){
+   for(let p=r.page;p<=r.endPage;p++)used.add(p)
+  }
+  return {records:questions,issues,used,structured:!!(questions.length||keys.length||inKey)}
+ }
+ function assemble(records){
+  const groups=new Map(),issues=[],bank=[]
+  let dupes=0
+  for(const r of records){
+   const opts=Array.from(r.options,x=>(x||'').trim())
+   while(opts.length&&!opts.at(-1))opts.pop()
+   if(!opts.length&&(r.section==='判断'||r.evidence.some(x=>binary.test(x.value))))opts.push('正确','错误')
+   const stub=placeholder(r.question)||missingStem(r.question)||opts.some(placeholder)
+   const essay=subjective(r.question)
+   if(!r.question||opts.length>8||(!stub&&!essay&&(r.bad||opts.length<2||opts.some(x=>!x)||new Set(opts).size!==opts.length))){
+    issues.push(r.source+' · 检查题干、连续且不同的选项　'+r.question.slice(0,42));continue
+   }
+   const id=JSON.stringify([r.question,opts,r.origin,stub||essay?r.source:null])
+   let group=groups.get(id)
+   if(!group){
+    group={r,opts,stub,evidence:[],locations:[],versions:new Set()}
+    groups.set(id,group)
+   }
+   const ev=r.evidence.map(e=>({...e,origin:r.origin}))
+   const fingerprint=ev.map(e=>choices(e.value,opts)?.join()||e.value).sort().join('|')
+   if(group.versions.has(fingerprint))dupes++
+   group.versions.add(fingerprint)
+   group.disputed||=[r.question,r.note,r.explanation,...opts,...ev.map(e=>e.value)].some(s=>s&&disputed(s))
+   group.ambiguous||=r.ambiguous
+   group.locations.push([r.source,r.note].filter(Boolean).join(' · '))
+   for(const e of ev)group.evidence.push({...e,...(r.explanation&&!e.explanation?{explanation:r.explanation}:{})})
+  }
+  for(const {r,opts,stub,evidence,locations,ambiguous,disputed:flagged} of groups.values()){
+   const defined=evidence.filter(e=>!blank(e.value))
+   const valid=defined.map(e=>choices(e.value,opts))
+   const distinct=new Set(valid.filter(Boolean).map(label))
+   const status=stub?'placeholder':subjective(r.question)?'subjective':flagged?'disputed':ambiguous?'ambiguous':!defined.length?'missing':distinct.size>1?'conflict':
+    valid.includes(null)?'invalid':r.origin===sourceKinds[4]?'model':''
+   const explanation=r.explanation||defined.find(e=>e.explanation)?.explanation||''
+   if(status)issues.push(r.source+' · '+statuses[status]+'　'+r.question.slice(0,44))
+   if(status==='invalid'&&defined.length===1&&/^[A-Ha-h]$/.test(defined[0].value))continue
+   const correct=status?[]:valid[0]
+   const ref=defined[0]?.value||''
+   const q=stamp({question:r.question,options:opts,answer:correct[0]??null,choices:correct,explanation,
+    originalAnswer:!status?ref:'',source:locations[0],endPage:r.endPage,
+    number:r.no,locations,evidence},r.origin,r.fileName,r.page)
+   if(status){
+    if(['placeholder','disputed','conflict','ambiguous','subjective'].includes(status)){
+     q.declaredOrigin=q.origin
+     q.origin=statuses[status]
+     q.source=q.origin+' · '+locations[0]
+    }
+    q.reviewStatus=status;q.basis=statuses[status]+'，需人工核对'}
+   else if(defined.length>1)q.repeatedAnswers=defined.length-1
+   bank.push(q)
+  }
+  return {bank,issues,dupes}
+ }
+ return {scan,assemble,ready,label,choices,statuses,originOf}
+})()
+
