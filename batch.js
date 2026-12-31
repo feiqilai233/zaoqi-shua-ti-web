@@ -1,5 +1,5 @@
 const letters='ABCDEFGH'
-const columns=['题目',...letters,'答案','解析']
+const columns=['题目',...letters,'答案','解析','题目来源','出处']
 function template(){
  const w=XLSX.utils.book_new(),s=XLSX.utils.aoa_to_sheet([columns,['2+3=?','4','5','','','','','','','B','示例，使用时删除'],['哪些是偶数？','2','3','4','','','','','','AC',''],['地球是行星','','','','','','','','','正确','']])
  s['!cols']=columns.map(x=>({wch:x==='题目'?48:16}))
@@ -39,7 +39,7 @@ async function parseFile(f,records,issues,origin){
  const r=XLSX.utils.decode_range(sheet['!fullref']||sheet['!ref'])
  if(r.e.c>100||r.e.r>5000){issues.push(tag+' · 请拆分为每表最多5000题、100列');continue}
  const rows=XLSX.utils.sheet_to_json(sheet,{header:1,raw:false,defval:'',blankrows:true})
- const h=rows.shift().map(x=>String(x).trim().toUpperCase().replace(/^题干$/,'题目').replace(/^正确答案$/,'答案').replace(/^选项([A-H])$/,'$1'))
+ const h=rows.shift().map(x=>String(x).trim().toUpperCase().replace(/^题干$/,'题目').replace(/^正确答案$/,'答案').replace(/^(答案解析|试题解析|解析说明)$/,'解析').replace(/^选项([A-H])$/,'$1'))
  if(!h.includes('题目')){issues.push(tag+' · 首行缺少题目列');continue}
  rows.forEach((row,n)=>{
  if(!row.some(x=>String(x).trim()))return
@@ -50,7 +50,7 @@ async function parseFile(f,records,issues,origin){
   if(v==='答案'||v==='参考答案')evidence.push({value:String(row[i]??'').trim(),where:source+' 第'+(i+1)+'列',method:'表格答案'})
  })
  records.push({source,fileName:src,origin:Paper.originOf(get('题目来源')||get('来源'),origin),question:get('题目'),
-  options:[...letters].map(get),evidence,explanation:get('解析'),note:get('出处')||get('来源')})
+  options:[...letters].map(get),evidence,explanation:h.flatMap((v,i)=>v==='解析'&&row[i]?[String(row[i]).trim()]:[]).join('\n'),note:get('出处')||get('来源')})
  })
  }
 }

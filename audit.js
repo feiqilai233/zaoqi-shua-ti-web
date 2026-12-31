@@ -81,7 +81,7 @@ const Audit=(()=>{
  function commit(q,current,initial,status){
   if(!selected.length||status==='placeholder')return
   const id=key(index,no),changed=current.join()!==selected.join()
-  if(changed&&state.flight?.keys.includes(id)){
+  if(changed&&(state.flight?.keys.includes(id)||state.birdRuns?.some(r=>r.ids.includes(id)))){
    byId('auditMsg').textContent='本题在未结束的闯关中。请先完成这场闯关，再改答案。'
    return
   }

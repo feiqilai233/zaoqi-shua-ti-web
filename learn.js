@@ -43,15 +43,20 @@ let cat='全部',list=[],pos,bi,paper='',kind=''
 const scores=state.scores,key=(i,j)=>i+'_'+j
 function home(c=cat){
  cat=c
+ window.scrollTo(0,0)
  const vals=Object.values(scores),i=state.last
+ const bird=state.birdRuns?.find(r=>!r.examId||state.examPlans?.some(e=>e.id===r.examId))
  view.innerHTML=`<section class="hero"><div class="nightScene" aria-hidden="true"></div><small style="color:#dce6ff">学习概览　·　已练 ${vals.length} 题　·　待复习 ${vals.filter(x=>!x).length} 题</small>
 <h1>${state.cursor?esc(banks[i].name):'上传课件，逐页练习。'}</h1>
 ${state.cursor?esc(state.cursor.order||'顺序练习')+'　·　第 '+(state.cursor.pos+1)+' 题':'用课件出题，或直接导入题库。'}
-<div class="row">${state.flight?'<button onclick="continueFlight()">✦ 继续闯关</button>':''}${state.cursor?'<button onclick="start('+i+',true)">继续练习 →</button>':''}<button onclick="box.showModal()">＋ 批量导入</button><button onclick="trainer.showModal()">✧ 课件出题</button><button onclick="mistakes()">复习错题</button></div></section>
- <div id="reviewEntry" hidden></div><div id="campInvite" onclick="semester()"><div><small>期末复习　/　我的课程</small><h2>选一门课，开始章节冒险</h2></div><button>进入地图 →</button></div>
- <div class="row"><h2 style="margin-right:auto">题库大厅</h2><input type="search" placeholder="搜索考试、科目或题库" oninput="cards(this.value)"></div>
+<div class="row">${bird?'<button class="resumeBird" onclick="BirdFlight.resume()">继续笨鸟先飞 · '+(bird.pos+1)+' / '+bird.ids.length+'</button>':''}${state.flight?'<button onclick="continueFlight()">✦ 继续闯关</button>':''}${state.cursor?'<button onclick="start('+i+',true)">继续练习 →</button>':''}<button onclick="box.showModal()">＋ 批量导入</button><button onclick="trainer.showModal()">✧ 课件出题</button><button onclick="mistakes()">刷全部错题（普通练习）</button><button onclick="semester()">我的课程</button><button onclick="StudyVault.show()">学习备份</button><button onclick="StudyPlus.history()">学习历史</button></div></section>
+ <div id="reviewEntry" hidden></div>
+ <div class="row"><h2 style="margin-right:auto">我的题库</h2><input type="search" placeholder="搜索考试、科目或题库" oninput="cards(this.value)"></div>
  <div class="row">${cats.map(x=>`<button class="${c===x?'on':''}" onclick="home('${x}')">${x}</button>`).join('')}</div><div class="grid" id="deck"></div>
  <footer>题库与进度仅保存在当前浏览器，清除网站数据会丢失记录。请定期导出「学习备份」。<br>课件在浏览器内解析，云端出题直连你选择的模型服务；不含真题题库，API Key 仅本次会话使用。</footer>`
+ let quick=document.getElementById('mobileStart')
+ if(!quick){quick=document.createElement('div');quick.id='mobileStart';document.getElementById('right').prepend(quick)}
+ quick.innerHTML=(bird?'<button onclick="BirdFlight.resume()">★ 继续飞行 · '+(bird.pos+1)+' / '+bird.ids.length+'</button>':state.cursor?'<button onclick="start('+i+',true)">继续练习 · 第 '+(state.cursor.pos+1)+' 题</button>':'<button onclick="deck.scrollIntoView()">选择题库 ↓</button>')+'<button onclick="box.showModal()">＋ 导入题目</button>'
  cards('')
  window.localReview?.entry()
 }
@@ -76,7 +81,7 @@ function cards(q){
  const n=bank.reduce((a,_,j)=>a+Number(key(i,j) in scores),0)
  const waiting=bank.filter(x=>!Paper.ready(x)).length
  const color=['#e5edff','#dff6ef','#fff0dd','#ede7ff'][i%4],fg=['#304dcc','#127662','#a25b0a','#7544c7'][i%4]
- return `<article style="--step:${Math.min(i,6)}"><div class="row"><b style="--bg:${color};--fg:${fg}">${icon}</b><small>${c} · ${i<7?'原创样题':'自主导入'}</small></div><h3>${esc(name)}</h3><small>已练 ${n} / ${bank.length-waiting} 题${waiting?" · "+waiting+" 待核对":""}</small><progress value="${n}" max="${Math.max(1,bank.length-waiting)}"></progress><button onclick="start(${i})">${waiting===bank.length?'查看待核对题':'进入练习　→'}</button><button class="auditLink" onclick="Audit.open(${i})">逐题核对</button>${i<7?'':'<button class="manage" onclick="arrangeBank('+i+')">编辑题库信息</button>'}</article>`
+ return `<article style="--step:${Math.min(i,6)}"><div class="row"><b style="--bg:${color};--fg:${fg}">${icon}</b><small>${c} · ${i<7?'原创样题':'自主导入'}</small></div><h3>${esc(name)}</h3><small>已练 ${n} / ${bank.length-waiting} 题${waiting?" · "+waiting+" 待核对":""}</small><progress value="${n}" max="${Math.max(1,bank.length-waiting)}"></progress><button onclick="start(${i})">${waiting===bank.length?'查看待核对题':'进入练习　→'}</button><button class="auditLink" onclick="Audit.open(${i})">逐题核对</button>${bank.some((q,j)=>scores[key(i,j)]===false)?'<button class="manage" onclick="mistakes(false,'+i+')">刷本库错题</button>':''}${i<7?'':'<button class="manage" onclick="arrangeBank('+i+')">编辑题库信息</button>'}</article>`
  }).join('')||'<section>没有匹配的题库，可更换关键词或导入自己的题库。</section>'
 }
 function selectField(field,label,value){

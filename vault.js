@@ -111,13 +111,60 @@ const StudyVault=(()=>{
   if(s.cursor){session(s.cursor,s.last);s.cursors[s.last]=s.cursor}
   for(const [i,c] of Object.entries(s.cursors)){requireValue(/^\d+$/.test(i));session(c,+i)}
   if(s.review)session(s.review,-1)
+  const exams=new Set()
+  for(const plans of [s.examPlans,s.examArchive]){
+   if(plans==null)continue
+   requireValue(Array.isArray(plans),'考试卡片格式错误')
+   for(const e of plans){
+    requireValue(object(e)&&text(e.id)&&!exams.has(e.id)&&text(e.name)&&typeof e.when==='string'&&Number.isFinite(Date.parse(e.when))&&Array.isArray(e.banks)&&e.banks.every(i=>position(i,all))&&new Set(e.banks).size===e.banks.length,'考试卡片格式错误')
+    exams.add(e.id);e.scores??={};e.cursors??={}
+    requireValue(object(e.scores)&&object(e.cursors))
+    for(const [k,v] of Object.entries(e.scores)){link(k);requireValue(typeof v==='boolean')}
+    for(const [i,c] of Object.entries(e.cursors)){requireValue(/^\d+$/.test(i));session(c,+i)}
+    if(e.review)session(e.review,-1)
+   }
+  }
+  for(const owner of [s,...(s.examPlans||[]),...(s.examArchive||[])]){
+   if(owner.bankReviews==null)continue
+   requireValue(object(owner.bankReviews))
+   for(const [i,c] of Object.entries(owner.bankReviews)){requireValue(/^\d+$/.test(i)&&position(+i,all));session(c,-1)}
+  }
+  if(s.practiceHistory!=null){
+   requireValue(Array.isArray(s.practiceHistory)&&s.practiceHistory.every(r=>object(r)&&text(r.name)&&text(r.mode)&&typeof r.at==='string'&&Number.isFinite(Date.parse(r.at))&&[r.correct,r.answered,r.total].every(n=>Number.isSafeInteger(n)&&n>=0)&&r.correct<=r.answered&&r.answered<=r.total),'学习历史格式错误')
+  }
   if(s.cardPositions!=null){
    requireValue(object(s.cardPositions)&&Object.values(s.cardPositions).every(n=>Number.isSafeInteger(n)&&n>=0))
+  }
+  function checkScope(run,ids){
+   const exam=run.examId==null?null:s.examPlans?.find(e=>e.id===run.examId)
+   requireValue(run.examId==null||exam,'闯关对应的考试不存在')
+   requireValue(run.bi===-1||position(run.bi,all))
+   requireValue(run.reviewBank==null||run.bi===-1&&position(run.reviewBank,all))
+   const bank=run.bi<0?run.reviewBank:run.bi
+   for(const id of ids){
+    const i=Number(id.split('_')[0])
+    requireValue((bank==null||bank===i)&&(!exam||exam.banks.includes(i)),'闯关题库不匹配')
+   }
+  }
+  if(s.birdRuns!=null){
+   requireValue(Array.isArray(s.birdRuns))
+   const scopes=new Set()
+   for(const r of s.birdRuns){
+    requireValue(object(r)&&Array.isArray(r.ids)&&position(r.pos,r.ids)&&r.ids.every(link)&&new Set(r.ids).size===r.ids.length,'飞行题号或进度无效')
+    checkScope(r,r.ids)
+    const scope=JSON.stringify([r.examId,r.bi,r.reviewBank])
+    requireValue(!scopes.has(scope)&&Object.hasOwn(r,'examId')&&Object.hasOwn(r,'reviewBank'))
+    scopes.add(scope)
+    const played=new Set(r.ids.slice(0,r.pos+1)),q=link(r.ids[r.pos])
+    requireValue(Array.isArray(r.missed)&&r.missed.every(k=>played.has(k))&&new Set(r.missed).size===r.missed.length)
+    requireValue(indices(r.picks,q,true)&&(r.gradedWith==null||indices(r.gradedWith,q)&&r.picks.length>0),'飞行选项无效')
+    if(r.gradedWith&&r.picks.join()!==r.gradedWith.join())requireValue(r.missed.includes(r.ids[r.pos]))
+   }
   }
   if(s.flight){
    const f=s.flight
    requireValue(Array.isArray(f.keys)&&f.keys.length>0&&f.keys.every(link))
-   requireValue(f.bi===-1||position(f.bi,all))
+   checkScope(f,f.keys)
    requireValue(['supply','question','retry','next','end'].includes(f.phase))
    requireValue(['index','hp','chain','points','round','shield','boost','hint','risk'].every(k=>Number.isSafeInteger(f[k])&&f[k]>=0))
    requireValue(f.index<=f.keys.length&&f.hp<=3&&f.round<=2&&Array.isArray(f.gear)&&f.gear.every(x=>typeof x==='string'))
@@ -183,7 +230,7 @@ const StudyVault=(()=>{
  function show(){
   generation++;candidate=null
   input('backupFile').value=''
-  input('backupSummary').textContent=blocked||'导出包含题库、答题进度、错题、闯关和通关记录。请妥善保存含课程原文的文件。'
+  input('backupSummary').textContent=blocked||'导出包含题库、答题进度、错题、闯关、考试卡片和学习历史记录。音频文件不进入备份。请妥善保存含课程原文的文件。'
   input('restoreNow').disabled=true
   input('undoRestore').disabled=true
   input('readOriginal').disabled=!lastRaw
@@ -221,6 +268,7 @@ const StudyVault=(()=>{
    report.textContent=(source==='undo'?'回退到恢复前的记录\n':'待恢复的学习记录\n')+
     s.custom.length+' 个自建题库 · '+s.custom.reduce((n,b)=>n+b.bank.length,0)+' 道题 · 已练 '+vals.length+' · 错题 '+vals.filter(x=>!x).length+' · 已通关 '+Object.values(s.cleared).filter(Boolean).length+' 章\n'+
     '待核对 '+s.custom.reduce((n,b)=>n+b.bank.filter(q=>!Paper.ready(q)).length,0)+' 题 · 已核对 '+(Object.keys(s.sampleChecks||{}).length+s.custom.reduce((n,b)=>n+b.bank.filter(q=>q.verification).length,0))+' 题\n'+
+    '考试 '+(s.examPlans?.length||0)+' 场 · 归档 '+(s.examArchive?.length||0)+' 场 · 笨鸟先飞 '+(s.birdRuns?.length||0)+' 局待续\n'+
     s.custom.slice(0,5).map(b=>b.name).join('、')+
     (legacy?'\n旧存档没有版本标识，请确认来源。桌面版四、六级记录会单独保留。':'')+
     '\n确认后替换本机学习记录，保留上一次恢复前的数据。'

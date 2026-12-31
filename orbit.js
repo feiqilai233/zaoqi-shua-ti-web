@@ -8,7 +8,7 @@ const expedition=(()=>{
  let gear,shield,risk,boost,hint,offers=[],removed=[],phase
  function checkpoint(where){
   phase=where
-  state.flight={bi,keys:pool.map(({i,j})=>key(i,j)),index,hp,chain,points,round,
+  state.flight={bi,examId:examPractice,reviewBank,keys:pool.map(({i,j})=>key(i,j)),index,hp,chain,points,round,
    gear:[...gear],shield,risk,boost,hint,offers:[...offers],removed:[...removed],
    missed:[...missed],phase,picks:[...(picks||[])]}
   if(!save()){
@@ -34,8 +34,8 @@ const expedition=(()=>{
  window.continueFlight=()=>{
   const f=state.flight
   if(!f)return
-  if(f.bi<0)mistakes()
-  else start(f.bi)
+  if(f.bi<0)mistakes(false,f.reviewBank??null,f.examId)
+  else start(f.bi,true,f.examId)
   restore(f)
  }
  const loot=[
@@ -76,7 +76,7 @@ const expedition=(()=>{
  if(!list.length)return
  if(job?.index===bi&&!job.finished){alert('还有章节题目正在生成。请等待完成或先停止生成。');return}
  const prev=state.flight
- if(!fresh&&prev&&prev.bi===bi)return restore(prev)
+ if(!fresh&&prev&&prev.bi===bi&&(prev.examId??null)===examPractice&&(prev.reviewBank??null)===reviewBank)return restore(prev)
  if(!fresh&&prev&&!confirm('另一场闯关还没结束。开始新一局将替换旧航程，学习成绩会保留。继续吗？'))return
  removed=[];offers=[];picks=[]
  pool=[...list]
@@ -117,7 +117,8 @@ const expedition=(()=>{
  if(ok){boost=Math.max(0,boost-1);won++;chain++;points+=gain;index++}
  else{if(guarded)shield--;else hp=Math.max(0,hp-1-risk);chain=0;missed.add(key(i,j))}
  // Keep errors for deliberate review even after the immediate retry.
- if(!ok||!missed.has(key(i,j)))scores[key(i,j)]=ok
+ if(!ok||!missed.has(key(i,j)))activeScores()[key(i,j)]=ok
+ if(currentExam())StudyPlus.draw()
  if(hp&&won===total&&banks[bi]?.lesson&&pool.length===banks[bi].bank.filter(Paper.ready).length)
   state.cleared[banks[bi].lesson]=true
  if(!checkpoint(!hp||won===total?'end':ok?'next':'retry'))return

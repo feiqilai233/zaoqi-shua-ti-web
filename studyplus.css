@@ -1,0 +1,95 @@
+/* Local multi-exam study dashboard, mobile and reduced-motion support */
+.examStack{background:#fff!important;border-color:#e3e8f2!important;color:#27334a!important;overflow:visible!important}
+.examHead small{margin-right:auto;font-weight:700;color:#4d607b}.examHead button,.examPager button,.month button{background:#f2f5ff;color:#314b8c}
+.examDeck{position:relative;margin:12px 0 6px;touch-action:pan-y;outline:none}.examDeck:focus-visible{outline:2px solid #4365cf;outline-offset:3px}
+.examBack{position:absolute;inset:8px -3px -6px 9px;border-radius:16px;background:#d9f2de;border:1px solid #c6e4d1;transform:rotate(2deg)}
+.examSlide{position:relative;z-index:1;border-radius:15px;padding:14px;border:1px solid #e2e6e8;min-width:0;box-shadow:0 3px 8px #4c58720c}
+.urgentExam{background:#ffeded;border-color:#f2caca}.laterExam{background:#e7f6e8;border-color:#cce6cf}.pastExam{background:#f2f3f4;color:#697382}.blankExam{background:#f5f7ff;margin:8px 0}
+.examSlide h3{margin:8px 0;overflow-wrap:anywhere}.examSlide small{color:#596779!important}.examSlide .row small{margin-right:auto}.examSlide .digits{font-size:42px;color:#b95156}.laterExam .digits{color:#397d50}.pastExam .digits{color:#777}
+.examSlide .ticks{font-size:15px;color:#695c68}.examPager{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:12px}
+.examPager button,.month .row button{min-width:32px;padding:2px 10px;font-size:22px;font-weight:bold}
+.examPager small,.examResources small{color:#526579!important}.examResources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.examResources small{display:block;width:100%;font-weight:600}.examResources button{font-size:12px;text-align:left;white-space:normal;padding:7px 9px;color:#243c63;background:#ffffffa9;max-width:100%;overflow-wrap:anywhere}
+#examBanks{max-height:28vh;overflow:auto;border:1px solid #dbe2ed;padding:8px;border-radius:10px;margin:8px 0 12px}#examBanks label{display:flex;align-items:flex-start;gap:7px;margin:3px 0;overflow-wrap:anywhere}
+#examBanks input[type=checkbox],#focusMusic input[type=checkbox],#focusBreak input[type=checkbox]{width:auto;margin:4px 0;flex:none}
+#examDelete{color:#b52f35;background:#ffe6e6}#monthCard .row{justify-content:space-between;gap:4px}#monthCard strong{font-size:15px;margin:0}.week button{padding:5px 0;border-radius:7px;min-width:0;font-size:13px}.week .target{outline:2px solid #e18c40;background:#fff2da;color:#6d451f;font-weight:bold}.week .today{background:#315bd4;color:white}.week .target.today{outline-color:#e18c40}
+#studyHistory{max-height:85dvh}#studyHistory article{margin:10px 0;padding:12px}#studyHistory h3{font-size:16px}
+.scoreHero{display:flex;align-items:baseline;gap:12px;background:#e8f5ed;color:#23693f;border-radius:16px;padding:14px;margin:10px 0}.scoreHero strong{font-size:32px;margin:0}.scoreHero small{color:#4c6d60}
+.answerSummary details{max-height:none;margin:8px 0;overflow:visible}.answerSummary h3{font-size:16px}.finishReport .row{align-items:stretch}.finishReport .row button{min-height:44px}
+#examStudyName,#focusProgress{display:block;margin:8px 0;color:#39577d;font-weight:bold}
+#focusBreak label{display:block;margin:10px 0}.restClock{font-size:32px;font-weight:bold;padding:14px;background:#dff4ee;color:#287255;border-radius:12px}.focusSettings,.launchBird{background:#e8f3e7!important;color:#35694c!important}
+#noiseControls label{display:flex;justify-content:space-between;gap:10px;align-items:center}#noiseControls input{flex:1;max-width:70%}
+#birdPlay{width:min(680px,94vw);max-height:90dvh;padding:20px;color:#21394c;background:#fffdf7}#birdPlay .birdTop{gap:5px;align-items:center}#birdPlay h2{margin:0 auto 0 0;font-size:22px}#birdPlay svg{display:block;width:100%;max-height:150px}#birdPlay h3{font-size:18px;white-space:pre-wrap}
+#birdScene{margin:10px 0;overflow:hidden}.birdSprite{transform:translateX(122px);animation:birdApproach .8s ease-out both}.birdPassed .birdSprite{animation:birdPass .5s ease-out both}.birdWait .birdSprite{animation:none;transform:translateX(122px)}
+@keyframes birdApproach{from{transform:translateX(8px)}to{transform:translateX(122px)}}
+@keyframes birdPass{from{transform:translateX(122px)}to{transform:translate(236px,var(--gate-y,0px))}}
+#birdDoors{display:grid;gap:9px;margin:14px 0}.birdDoor{display:flex;align-items:center;gap:10px;border:2px solid #b8d7bc;background:#f1fbef;text-align:left;min-height:50px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}.birdDoor strong{flex:none;font-size:16px;background:#4c8d69;color:white;padding:5px 10px;border-radius:8px;margin:0}.birdDoor[aria-pressed=true]{border-color:#377d50;background:#cdeed5}.birdDoor.bad{border-color:#ce8a8a;background:#ffe2e0}.birdDoor.good{border-color:#65ba83;background:#d6f5e2}.birdDoor:disabled{opacity:1}
+#birdResult p{padding:10px;border-radius:10px}#birdPlay button{min-height:42px}#birdPlay button:focus-visible{outline:3px solid #2a687d}.birdEnd{text-align:center}
+@media(prefers-reduced-motion:reduce){.birdSprite,.birdPassed .birdSprite{animation:none!important}.birdPassed .birdSprite{transform:translate(236px,var(--gate-y,0px))}}
+@media(max-width:900px){
+ #right .examStack{display:block;padding:10px 14px}.examHead{margin:0}.examSlide{padding:11px}.examSlide .row{margin:0}.examSlide h3{font-size:18px!important}.examDeck{margin-top:8px}.examSlide .digits{font-size:31px!important}.examSlide .ticks{font-size:16px}.examResources button{min-height:36px}
+ #right .month{display:block!important;margin-top:12px;padding:12px}#right .week{display:grid!important;gap:3px;margin-top:5px}#right .week span,#right .week button{min-height:22px;padding:2px 0;font-size:12px}#monthCard .row button{padding:0 7px}
+ body:has(.study,#camp,#flash,#courseMenu,#personal) #monthCard{display:none!important}
+ #focusMusic label input[type=range]{width:auto;min-width:100px}
+ #birdPlay{padding:12px}#birdPlay h2{font-size:19px}#birdPlay h3{font-size:16px}
+}
+@media(max-width:420px){#birdPlay .birdTop small{display:none}.examResources .examResource{font-size:12px}.examPager small{font-size:11px}}
+
+.studyTools{max-height:none;background:#f7f9fc;padding:8px 12px;margin:8px 0}.studyTools summary{color:#53657c;font-size:13px}.studyTools button{font-size:13px}
+@media(max-width:900px){body:has(.study) #clockCard{display:none!important}}
+
+/* Keep controls reachable on narrow displays and make the chosen exit visible. */
+.examResources progress,.birdPath progress{height:7px;margin:2px 0;accent-color:#518b76}
+.examResources progress{width:100%}
+.focusSizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.focusSizes input{display:block;width:100%;padding:9px 5px}
+#focusBreak [hidden]{display:none}
+#focusBreak select,#customRest{width:auto;max-width:100%}
+#focusError{color:#a73544}
+.birdPath{display:flex;align-items:center;gap:12px;font-size:14px;color:#52755c;font-weight:600;margin-top:8px}
+.birdPath progress{flex:1;min-width:0;width:0}
+.birdPath span:last-child{color:#995d0a}
+.birdSource{display:block;margin-top:6px;color:#5a726f}
+.openGate rect{fill:#fff4b7;stroke:#dc982d}
+#birdStop{margin-top:10px;font-size:13px;color:#677586;background:transparent}
+#birdPlay,#focusBreak{overscroll-behavior:contain;overflow-wrap:anywhere;overflow-y:auto}
+#birdPlay .birdDoor{min-width:0;min-height:48px}
+#birdDoors{grid-template-columns:minmax(0,1fr)}
+#birdResult p{white-space:pre-wrap}
+@media(max-width:900px){
+ .examResources button,.examPager button{min-height:42px}
+ #right .week button{min-height:32px}
+ #focusBreak{padding:16px}
+ #birdPlay .birdTop button{padding:6px 9px}
+}
+
+#mobileStart{display:none}
+#focusBreak label:has(#gradualEnabled){display:flex;align-items:center;gap:8px}
+#focusBreak #gradualEnabled{margin:0;width:18px;height:18px}
+#focusBreak input,#focusBreak select{margin:4px 0}
+#focusError:empty{display:none}
+#focusBreak .row{margin-top:12px;gap:6px}
+#birdScene{position:relative}
+.skyGate{cursor:pointer}
+.pickedGate:not(.openGate) rect{fill:#b8e3fc;stroke:#4289c4}
+.birdReward{position:absolute;left:15%;top:30%;font-size:20px;color:#8f5309;background:#fff2b7;border-radius:20px;padding:3px 12px;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ .birdReward{animation:rewardUp .45s ease-out both}
+ @keyframes rewardUp{from{transform:translateY(12px) scale(.8);opacity:0}to{transform:translateY(0)}}
+ .examSlide{animation:cardSettle .22s ease-out}
+ @keyframes cardSettle{from{transform:translateY(4px);opacity:.65}}
+}
+@media(max-width:900px){
+ body:has(.hero) #mobileStart{display:flex;gap:9px;margin-bottom:12px}
+ #mobileStart button{flex:1;min-height:44px;background:white;color:#365078;border:1px solid #dfe6f3;padding:6px;font-size:14px}
+ #mobileStart button:first-child{flex:1.35;background:linear-gradient(110deg,#3b62d3,#6264cc);color:white;border:0}
+ #focusBreak{font-size:15px;max-height:92dvh}
+ #focusBreak h2{margin:0}
+ #focusBreak .row button{padding:9px 10px}
+}
+#birdPlay .birdDoor:disabled{opacity:1!important;color:#374861;cursor:default}
+#birdPlay .birdDoor.good{color:#14563c;background:#d9f6e5!important;border-color:#64af88}
+#birdPlay .birdDoor.bad{color:#842f31;background:#ffeded!important;border-color:#df8989}
+#birdScene.birdPassed .openGate rect{fill-opacity:.32}
+#birdScene.birdPassed .openGate text{transform:translateX(-11px)}
+#birdScene{max-width:364px;margin-inline:auto}
+.examResources small{font-size:12px;line-height:1.75}

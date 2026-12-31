@@ -1,8 +1,12 @@
-let order='顺序练习',attempts={},draftsByPos={}
-function start(i,resume=false){
+let order='顺序练习',attempts={},draftsByPos={},examPractice=null,reviewBank=null,finishSignature=''
+const currentExam=()=>window.StudyPlus?.find(examPractice)
+const activeScores=()=>currentExam()?.scores||scores
+function start(i,resume=false,examId=null){
+ examPractice=window.StudyPlus?.find(examId)?.banks.includes(i)?examId:null;reviewBank=null;finishSignature='';window.FocusRoutine?.reset()
+
  if(!banks[i].bank.some(Paper.ready)){if(!document.getElementById('camp'))home('我的题库');Audit.open(i);return false}
  bi=i
- const cur=state.cursors[i]||(resume&&state.last===i?state.cursor:null)
+ const cur=currentExam()?currentExam().cursors?.[i]:state.cursors[i]||(resume&&state.last===i?state.cursor:null)
  paper=cur?cur.paper:''
  kind=cur?cur.kind:''
  order=cur?.order||'顺序练习'
@@ -11,11 +15,12 @@ function start(i,resume=false){
   const shown=new Set(cur.ids)
   banks[i].bank.forEach((q,j)=>{if(Paper.ready(q)&&!shown.has(j))cur.ids.push(j)})
  }
- list=cur.ids.map(j=>({i,j,q:banks[i].bank[j]}));attempts=cur.attempts||{};draftsByPos=cur.drafts||{};pos=cur.pos;render()
+ list=cur.ids.map(j=>({i,j,q:banks[i].bank[j]}));attempts=cur.attempts||{};draftsByPos=cur.drafts||{};pos=cur.pos;window.FocusRoutine?.restore(cur.focus);render()
  }else filter(cur?cur.pos:0)
 }
 function filter(p=0){
- list=banks[bi].bank.map((q,j)=>({q,i:bi,j})).filter(({q,j})=>Paper.ready(q)&&(!paper||q.paper===paper)&&(!kind||q.type===kind)&&(order!=='只练未做'||!(key(bi,j) in scores)))
+ finishSignature='';window.FocusRoutine?.reset()
+ list=banks[bi].bank.map((q,j)=>({q,i:bi,j})).filter(({q,j})=>Paper.ready(q)&&(!paper||q.paper===paper)&&(!kind||q.type===kind)&&(order!=='只练未做'||!(key(bi,j) in activeScores())))
  if(order==='随机练习')for(let a=list.length-1;a>0;a--){
  const b=Math.floor(Math.random()*(a+1));[list[a],list[b]]=[list[b],list[a]]
  }
@@ -25,33 +30,44 @@ function byKey(id){
  const [i,j]=id.split('_').map(Number)
  return {i,j,q:banks[i].bank[j]}
 }
-function mistakes(reset=false){
- bi=-1
- const prev=!reset&&state.review
- const wrong=Object.keys(scores).filter(id=>scores[id]===false&&byKey(id).q)
- const keep=prev?.ids?.some(id=>wrong.includes(id))
- const ids=keep?[...new Set([...prev.ids,...wrong])]:wrong
+function mistakes(reset=false,bankFilter=null,examId=null){
+ bi=-1;reviewBank=Number.isInteger(bankFilter)?bankFilter:null
+ examPractice=window.StudyPlus?.find(examId)?examId:null;finishSignature='';window.FocusRoutine?.reset()
+ const e=currentExam(),owner=e||state
+ const prev=!reset&&(reviewBank===null?owner.review:owner.bankReviews?.[reviewBank])
+ const wrong=Object.keys(activeScores()).filter(id=>activeScores()[id]===false&&Paper.ready(byKey(id).q)&&(reviewBank===null||byKey(id).i===reviewBank)&&(!e||e.banks.includes(byKey(id).i)))
+ const keep=prev?.ids?.some(id=>wrong.includes(id))&&prev.ids.every(id=>(reviewBank===null||byKey(id).i===reviewBank)&&(!e||e.banks.includes(byKey(id).i)))
+ const ids=keep?[...new Set([...prev.ids,...wrong])].filter(id=>Paper.ready(byKey(id).q)&&(reviewBank===null||byKey(id).i===reviewBank)&&(!e||e.banks.includes(byKey(id).i))):wrong
  list=ids.map(byKey)
- pos=keep?prev.pos:0;attempts=keep?prev.attempts||{}:{};draftsByPos=keep?prev.drafts||{}:{}
- if(!list.length)state.review=null
+ pos=keep?Math.min(prev.pos,ids.length-1):0;attempts=keep?prev.attempts||{}:{};draftsByPos=keep?prev.drafts||{}:{}
+ if(keep)window.FocusRoutine?.restore(prev.focus)
+ if(!list.length){pos=0;if(reviewBank===null)owner.review=null;else if(owner.bankReviews)delete owner.bankReviews[reviewBank]}
  render()
 }
+function resetPractice(){if(bi<0)mistakes(true,reviewBank,examPractice);else filter()}
+function retryCurrent(){mistakes(true,bi<0?reviewBank:bi,examPractice)}
 function remember(){
- const details={pos,attempts,drafts:draftsByPos}
- if(bi<0)state.review={...details,ids:list.map(x=>key(x.i,x.j))}
- else{
-  state.last=bi
-  state.cursor=state.cursors[bi]={...details,paper,kind,order,ids:list.map(x=>x.j)}
+ const details={pos,attempts,drafts:draftsByPos,focus:window.FocusRoutine?.snapshot()},exam=currentExam()
+ if(bi<0){
+  const c={...details,ids:list.map(x=>key(x.i,x.j))}
+  const owner=exam||state
+  if(reviewBank===null)owner.review=c
+  else {(owner.bankReviews??={})[reviewBank]=c}
+ }else{
+  const c={...details,paper,kind,order,ids:list.map(x=>x.j)}
+  if(exam){(exam.cursors??={})[bi]=c}
+  else{state.last=bi;state.cursor=state.cursors[bi]=c}
  }
  return save()
 }
 function render(){
  const prior=document.querySelector('#task progress')?.position
  const wrong=bi===-1
- view.innerHTML=`<section class="study"><div class="row"><button onclick="home()">← 大厅</button><h3 style="margin-right:auto">${wrong?'错题重练':esc(banks[bi].name)}</h3>${list.length?'<button class="launch" onclick="expedition()">✦ 闯关模式</button>':''}${banks[bi]?.lesson?'<button onclick="semester(banks[bi].courseName??banks[bi].courseIndex)">章节地图</button>':''}<button onclick="bi<0?mistakes(true):filter()">重新练习</button><button onclick="finish()">结束本轮</button></div>
- <div class="row">${wrong?'':'<select onchange="order=this.value;filter()">'+['顺序练习','随机练习','只练未做'].map(x=>'<option '+(x===order?'selected':'')+'>'+x+'</option>').join('')+'</select>'}</div><small id="jobArea"></small><div id="task"></div></section>`
+ view.innerHTML=`<section class="study"><div class="row"><button onclick="home()">← 我的题库</button><h3 style="margin-right:auto">${wrong?(reviewBank===null?'错题重练':esc(banks[reviewBank].name)+' · 错题重练'):esc(banks[bi].name)}</h3>${list.length?'<button class="launch" onclick="expedition()">✦ 星际闯关</button><button class="launchBird" onclick="BirdFlight.open()">笨鸟先飞</button><button class="focusSettings" onclick="FocusRoutine.settings()">渐进专注</button>':''}${banks[bi]?.lesson?'<button onclick="semester(banks[bi].courseName??banks[bi].courseIndex)">章节地图</button>':''}<button onclick="resetPractice()">重新练习</button><button onclick="finish()">结束本轮</button></div>
+ <div class="row">${wrong?'':'<select onchange="order=this.value;filter()">'+['顺序练习','随机练习','只练未做'].map(x=>'<option '+(x===order?'selected':'')+'>'+x+'</option>').join('')+'</select>'}</div><small id="jobArea"></small><details class="studyTools"><summary>题库工具</summary><div class="row"><button onclick="box.showModal()">批量导入</button><button onclick="trainer.showModal()">课件出题</button><button onclick="StudyVault.show()">学习备份</button></div></details><small id="examStudyName"></small><small id="focusProgress"></small><div id="task"></div></section>`
  if(!list.length){if(!wrong)remember();task.textContent=wrong?'目前没有待复习的错题。':'没有符合条件的题目，请切换练习模式或筛选条件。';return}
  const {q,i,j}=list[pos],multi=q.choices?.length>1
+ document.getElementById('examStudyName').textContent=currentExam()?'本场考试：'+currentExam().name:'';window.FocusRoutine?.paint()
  remember()
  task.innerHTML=`<progress value="${pos+1}" max="${list.length}"></progress><p><small><span id="taskCount">${pos+1} / ${list.length}</span>　·　${multi?'多选题':q.options.join()==='正确,错误'?'判断题':'单选题'}　·　${esc(q.source||banks[i].name)} ${q.type==='真题听力'?'（暂无音频，仅供核对答案）':''}</small></p>
  ${q.passage?.length?'<details open><summary>阅读材料</summary>'+q.passage.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':''}
@@ -89,17 +105,18 @@ function grade(){
  const chosen=opts().flatMap((x,k)=>x.classList.contains('picked')?[k]:[])
  if(!chosen.length)return
  const ok=chosen.join()===(q.choices||[q.answer]).join()
- const previous=scores[key(i,j)],draft=draftsByPos[pos]
- attempts[pos]={chosen,ok,gradedWith:(q.choices||[q.answer]).slice()};scores[key(i,j)]=ok;delete draftsByPos[pos]
+ const marks=activeScores(),previous=marks[key(i,j)],draft=draftsByPos[pos]
+ attempts[pos]={chosen,ok,gradedWith:(q.choices||[q.answer]).slice()};marks[key(i,j)]=ok;delete draftsByPos[pos]
+ const undoFocus=window.FocusRoutine?.answered(ok,q)
  if(!remember()){
-  if(previous==null)delete scores[key(i,j)]
-  else scores[key(i,j)]=previous
+  undoFocus?.();if(previous==null)delete marks[key(i,j)]
+  else marks[key(i,j)]=previous
   delete attempts[pos];if(draft)draftsByPos[pos]=draft
   result.textContent='本题未保存，请先检查存储或刷新页面。'
   if(!draft)opts().forEach(x=>{x.classList.remove('picked');x.setAttribute('aria-pressed','false')})
   return
  }
- chime(ok);feedback();paintSheet();reaction(task,ok)
+ chime(ok);feedback();paintSheet();reaction(task,ok);if(currentExam())window.StudyPlus?.draw()
 }
 function feedback(){
  const {q}=list[pos],{chosen,ok,gradedWith}=attempts[pos],right=q.choices||[q.answer]
@@ -116,14 +133,25 @@ function feedback(){
  result.className=ok?'good':'bad'
  window.localReview?.reference(result,q)
 }
-function advance(){if(pos+1===list.length&&job?.index===bi&&!job.finished&&order==='顺序练习'){showJob();return}if(pos+1===list.length)return finish();pos++;render()}
+function advance(){if(pos+1===list.length&&job?.index===bi&&!job.finished&&order==='顺序练习'){showJob();return}if(pos+1===list.length)return finish();if(window.FocusRoutine?.pauseBeforeAdvance())return;pos++;render()}
 function finish(){
+ window.scrollTo(0,0)
  const a=Object.values(attempts),correct=a.filter(x=>x.ok).length
- const missed=list.findIndex((_,n)=>!attempts[n])
- view.innerHTML=`<section class="study"><small>本轮练习</small><h1>答对 ${correct} / ${a.length} 道已答题</h1><p>答错 ${a.length-correct} 题　·　未答 ${list.length-a.length} 题</p>${missed<0?'':'<button onclick="pos='+missed+';render()">继续未答题</button>'}${banks[bi]?.lesson?'<button onclick="semester(banks[bi].courseName??banks[bi].courseIndex)">章节地图</button>':''}<button onclick="home()">返回大厅</button><button class="primary" onclick="mistakes()">全部错题重练</button></section>`
+ const missed=list.findIndex((_,n)=>!attempts[n]),name=bi<0?(reviewBank===null?'错题重练':banks[reviewBank].name+' · 错题重练'):banks[bi].name
+ const rightLabel=a=>a.map(k=>String.fromCharCode(65+k)).join('、')
+ const summary=list.map(({q},n)=>{
+  const mark=attempts[n];if(!mark)return ''
+  return '<details><summary>第 '+(n+1)+' 题 · '+(mark.ok?'答对':'答错')+' · '+esc(q.question.slice(0,66))+'</summary><h3>'+esc(q.question)+'</h3><p>你的答案 '+rightLabel(mark.chosen)+'　当时正确答案 '+rightLabel(mark.gradedWith||q.choices||[q.answer])+'</p><p>'+esc(q.explanation||'暂无解析')+'</p></details>'
+ }).join('')
+ view.innerHTML='<section class="study finishReport"><small>本轮练习'+(currentExam()?' · '+esc(currentExam().name):'')+'</small><h1>答对 '+correct+' / '+a.length+' 道已答题</h1><div class="scoreHero"><strong>'+(a.length?Math.round(correct/a.length*100)+'%':'—')+'</strong><small>正确率</small></div><p>已完成 '+a.length+' / '+list.length+' 题 · 百分制成绩 '+(list.length?Math.round(correct/list.length*100)+' 分（未答不计分）':'—')+'</p><p>答错 '+(a.length-correct)+' 题　·　未答 '+(list.length-a.length)+' 题</p><div class="row"><button class="primary" onclick="retryCurrent()">刷错题（本轮题库）</button>'+(missed<0?'':'<button onclick="pos='+missed+';render()">继续未答题</button>')+(banks[bi]?.lesson?'<button onclick="semester(banks[bi].courseName??banks[bi].courseIndex)">章节地图</button>':'')+'<button onclick="home()">返回我的题库</button>'+(!currentExam()?'<button onclick="mistakes()">全部错题重练</button>':'')+'<button onclick="StudyPlus.history()">学习历史</button></div><h3>作答回顾与解析</h3><div class="answerSummary">'+(summary||'<p>还没有作答。</p>')+'</div></section>'
+ const signature=JSON.stringify([bi,examPractice,reviewBank,list.map(x=>key(x.i,x.j)),attempts])
+ const undo=a.length&&finishSignature!==signature?window.StudyPlus?.record(name,bi<0?'错题重练':order,correct,a.length,list.length,examPractice):null
  if(missed<0){
-  if(bi<0)state.review=null
+  const exam=currentExam()
+  if(bi<0){const owner=exam||state;if(reviewBank===null)owner.review=null;else if(owner.bankReviews)delete owner.bankReviews[reviewBank]}
+  else if(exam)delete exam.cursors[bi]
   else {delete state.cursors[bi];if(state.last===bi)state.cursor=null}
-  save()
  }
+ if(save())finishSignature=signature;else undo?.()
+ if(currentExam())window.StudyPlus?.draw()
 }
